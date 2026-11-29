@@ -1,0 +1,1626 @@
+[
+  {
+    "key": "iphone_13_128",
+    "model": "iPhone 13 128GB",
+    "amount_inr": 49900,
+    "observed_at": "2026-11-26T08:32:15.011+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-13-128-gb-pink-lwhntk-7672649"
+  },
+  {
+    "key": "iphone_14_128",
+    "model": "iPhone 14 128GB",
+    "amount_inr": 54900,
+    "observed_at": "2026-11-26T08:32:15.011+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-14-128-gb-midnight-l7ucfv"
+  },
+  {
+    "key": "iphone_15_128",
+    "model": "iPhone 15 128GB",
+    "amount_inr": 59900,
+    "observed_at": "2026-11-26T08:32:15.011+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-15-128gb-yellow-lmiqm5-7533787"
+  },
+  {
+    "key": "iphone_16_128",
+    "model": "iPhone 16 128GB",
+    "amount_inr": 69900,
+    "observed_at": "2026-11-26T08:32:16.215+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-16-128-gb-pink-m0xrri-8590261"
+  },
+  {
+    "key": "iphone_16_plus_128",
+    "model": "iPhone 16 Plus 128GB",
+    "amount_inr": 79900,
+    "observed_at": "2026-11-26T08:32:16.357+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-16-plus-128-gb-black-m0xqp8-8590111"
+  },
+  {
+    "key": "iphone_16e_128",
+    "model": "iPhone 16e 128GB",
+    "amount_inr": 59900,
+    "observed_at": "2026-11-26T08:32:16.854+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-16e-128-gb-white-m7die8-8892822"
+  },
+  {
+    "key": "iphone_17_pro_256",
+    "model": "iPhone 17 Pro 256GB",
+    "amount_inr": 127900,
+    "observed_at": "2026-11-26T08:32:17.171+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-17-pro-256-gb-cosmic-orange-mff5yc-9388032"
+  },
+  {
+    "key": "iphone_17_pro_max_256",
+    "model": "iPhone 17 Pro Max 256GB",
+    "amount_inr": 139990,
+    "observed_at": "2026-11-26T08:32:17.214+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-17-pro-max-256-gb-cosmic-orange-mff2f0-9387382"
+  },
+  {
+    "key": "iphone_air_256",
+    "model": "iPhone Air 256GB",
+    "amount_inr": 94990,
+    "observed_at": "2026-11-26T08:32:17.474+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-air-256-gb-light-gold-mff3zk-9387394"
+  },
+  {
+    "key": "samsung_s26_plus_256",
+    "model": "Samsung Galaxy S26+ 256GB",
+    "amount_inr": 109999,
+    "observed_at": "2026-11-26T08:32:19.784+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-s26-plus-5g-256-gb-12-gb-ram-with-ai-phone-photo-assist-creative-studio-4900-mah-battery-super-fast-wireless-charging-black-mobile-phone-mm3coq-9959782"
+  },
+  {
+    "key": "samsung_z_flip_7_256",
+    "model": "Samsung Galaxy Z Flip 7 256GB",
+    "amount_inr": 109999,
+    "observed_at": "2026-11-26T08:32:21.521+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-z-flip7-5g-256-gb-12-gb-ram-red-mobile-phone-mcym9e-9286498"
+  },
+  {
+    "key": "oneplus_13_12_256",
+    "model": "OnePlus 13 12/256GB",
+    "amount_inr": 69999,
+    "observed_at": "2026-11-26T08:35:12.028+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-13-256-gb-12-gb-ram-artic-dawn-mobile-phone-m5nsa4-8822010"
+  },
+  {
+    "key": "oneplus_13s_12_256",
+    "model": "OnePlus 13s 12/256GB",
+    "amount_inr": 54999,
+    "observed_at": "2026-11-26T08:32:23.237+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-13s-256-gb-12-gb-ram-pink-satin-mobile-phone-mbj1l7-9249905"
+  },
+  {
+    "key": "oneplus_15_12_256",
+    "model": "OnePlus 15 12/256GB",
+    "amount_inr": 85999,
+    "observed_at": "2026-11-26T08:32:23.466+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-15-5g-256-gb-12-gb-ram-sand-storm-mobile-phone-mhufx9-9576563"
+  },
+  {
+    "key": "vivo_y400_5g_8_128",
+    "model": "Vivo Y400 5G 8/128GB",
+    "amount_inr": 31999,
+    "observed_at": "2026-11-26T08:32:25.130+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y400-5g-128-gb-8-gb-ram-pearl-white-mobile-phone-mrkkzi-10306329"
+  },
+  {
+    "key": "oppo_find_x9_pro_16_512",
+    "model": "Oppo Find X9 Pro 16/512GB",
+    "amount_inr": 109999,
+    "observed_at": "2026-11-26T08:32:26.212+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-find-x9-pro-5g-512-gb-16-gb-ram-titanium-charcoal-mobile-phone-mhsz8i-9572234"
+  },
+  {
+    "key": "poco_x7_5g_8_128",
+    "model": "Poco X7 5G 8/128GB",
+    "amount_inr": 17999,
+    "observed_at": "2026-11-26T08:32:27.794+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-x7-5g-128-gb-8-gb-ram-green-mobile-phone-m5qo3k-8834071"
+  },
+  {
+    "key": "realme_gt_7_5g_8_256",
+    "model": "Realme GT 7 5G 8/256GB",
+    "amount_inr": 36999,
+    "observed_at": "2026-11-26T08:32:28.200+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-gt-7-5g-256-gb-8-gb-ram-black-mobile-phone-mbganz-9247296"
+  },
+  {
+    "key": "realme_16_5g_8_128",
+    "model": "Realme 16 5G 8/128GB",
+    "amount_inr": 36999,
+    "observed_at": "2026-11-26T08:32:28.699+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16-5g-128-gb-8-gb-ram-air-black-mobile-phone-mniujc-10005735"
+  },
+  {
+    "key": "google_pixel_10_pro_xl_256",
+    "model": "Google Pixel 10 Pro XL 256GB",
+    "amount_inr": 124999,
+    "observed_at": "2026-11-26T08:35:19.098+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-10-pro-xl-256-gb-16-gb-ram-moonstone-mobile-phone-mejxf9-9345016"
+  },
+  {
+    "key": "samsung_a57_5g_8_256",
+    "model": "Samsung Galaxy A57 5G 8/256GB",
+    "amount_inr": 54826,
+    "observed_at": "2026-11-26T08:32:30.996+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-a57-5g-256-gb-8-gb-ram-awesome-navy-mobile-phone-mnacdr-9995150"
+  },
+  {
+    "key": "samsung_s26_plus_512",
+    "model": "Samsung Galaxy S26+ 512GB",
+    "amount_inr": 129999,
+    "observed_at": "2026-11-26T08:32:31.941+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-s26-plus-5g-512-gb-12-gb-ram-with-ai-phone-photo-assist-creative-studio-4900-mah-battery-super-fast-wireless-charging-black-mobile-phone-mm3con-9959777"
+  },
+  {
+    "key": "samsung_z_fold_7_512",
+    "model": "Samsung Galaxy Z Fold 7 512GB",
+    "amount_inr": 186999,
+    "observed_at": "2026-11-26T08:32:32.458+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-z-fold7-5g-512-gb-12-gb-ram-jet-black-mobile-phone-mcymm9-9286509"
+  },
+  {
+    "key": "vivo_v60e_8_256",
+    "model": "Vivo V60e 8/256GB",
+    "amount_inr": 33999,
+    "observed_at": "2026-11-26T08:32:32.537+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-v60e-256-gb-8-gb-ram-gold-mobile-phone-mgezd4-9519719"
+  },
+  {
+    "key": "oppo_f33_5g_8_256",
+    "model": "Oppo F33 5G 8/256GB",
+    "amount_inr": 39999,
+    "observed_at": "2026-11-26T08:32:33.640+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-f33-5g-256-gb-8-gb-ram-forest-green-mobile-phone-mo15q4-10019340"
+  },
+  {
+    "key": "vivo_v60_8_256",
+    "model": "Vivo V60 8/256GB",
+    "amount_inr": 38999,
+    "observed_at": "2026-11-26T08:32:34.002+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-v60-256-gb-8-gb-ram-grey-mobile-phone-meazk0-9322473"
+  },
+  {
+    "key": "poco_m7_pro_5g_8_256",
+    "model": "Poco M7 Pro 5G 8/256GB",
+    "amount_inr": 16999,
+    "observed_at": "2026-11-26T08:32:34.154+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-m7-pro-5g-256-gb-8-gb-ram-olive-mobile-phone-m4qzgw-8769431"
+  },
+  {
+    "key": "oneplus_nord_6_8_256",
+    "model": "OnePlus Nord 6 8/256GB",
+    "amount_inr": 46999,
+    "observed_at": "2026-11-26T08:35:24.045+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-nord-6-5g-256-gb-8-gb-ram-fresh-mint-mobile-phone-moiium-10047667"
+  },
+  {
+    "key": "vivo_y400_5g_8_256",
+    "model": "Vivo Y400 5G 8/256GB",
+    "amount_inr": 34999,
+    "observed_at": "2026-11-26T08:32:35.561+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y400-256-gb-8-gb-ram-green-mobile-phone-mdzti0-9313775"
+  },
+  {
+    "key": "poco_x7_5g_8_256",
+    "model": "Poco X7 5G 8/256GB",
+    "amount_inr": 19999,
+    "observed_at": "2026-11-26T08:32:35.737+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-x7-5g-256-gb-8-gb-ram-silver-mobile-phone-m5qo3s-8834077"
+  },
+  {
+    "key": "iphone_17_pro_max_512",
+    "model": "iPhone 17 Pro Max 512GB",
+    "amount_inr": 165990,
+    "observed_at": "2026-11-26T08:32:36.318+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-17-pro-max-512-gb-cosmic-orange-mff2k1-9387384"
+  },
+  {
+    "key": "iphone_17_pro_max_1tb",
+    "model": "iPhone 17 Pro Max 1TB",
+    "amount_inr": 185990,
+    "observed_at": "2026-11-26T08:32:37.059+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-17-pro-max-1-tb-silver-mff2lc-9387387"
+  },
+  {
+    "key": "iphone_17_pro_max_2tb",
+    "model": "iPhone 17 Pro Max 2TB",
+    "amount_inr": 224990,
+    "observed_at": "2026-11-26T08:32:37.310+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-17-pro-max-2-tb-cosmic-orange-mff2qw-9387391"
+  },
+  {
+    "key": "iphone_air_512",
+    "model": "iPhone Air 512GB",
+    "amount_inr": 139900,
+    "observed_at": "2026-11-26T08:32:38.150+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-air-512-gb-light-gold-mff3zk-9387399"
+  },
+  {
+    "key": "realme_16_5g_8_256",
+    "model": "Realme 16 5G 8/256GB",
+    "amount_inr": 39999,
+    "observed_at": "2026-11-26T08:32:38.770+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16-5g-256-gb-8-gb-ram-air-black-mobile-phone-mniujc-10005734"
+  },
+  {
+    "key": "google_pixel_10_256",
+    "model": "Google Pixel 10 256GB",
+    "amount_inr": 67999,
+    "observed_at": "2026-11-26T08:32:38.854+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-10-256-gb-12-gb-ram-obsidian-mobile-phone-mejw49-9345004"
+  },
+  {
+    "key": "samsung_s26_ultra_1tb",
+    "model": "Samsung Galaxy S26 Ultra 1TB",
+    "amount_inr": 214999,
+    "observed_at": "2026-11-26T08:32:39.759+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-s26-ultra-5g-1-tb-16-gb-ram-with-built-in-privacy-display-ai-phone-photo-assist-creative-studio-5000-mah-battery-cobalt-violet-mobile-phone-mm3coq-9959790"
+  },
+  {
+    "key": "iphone_17_512",
+    "model": "iPhone 17 512GB",
+    "amount_inr": 102900,
+    "observed_at": "2026-11-26T08:32:41.060+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-17-512-gb-mist-blue-mff8s2-9391640"
+  },
+  {
+    "key": "oneplus_13s_12_512",
+    "model": "OnePlus 13s 12/512GB",
+    "amount_inr": 59999,
+    "observed_at": "2026-11-26T08:32:41.406+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-13s-512-gb-12-gb-ram-green-silk-mobile-phone-mbj1l7-9249903"
+  },
+  {
+    "key": "samsung_s25_512",
+    "model": "Samsung Galaxy S25 512GB",
+    "amount_inr": 104999,
+    "observed_at": "2026-11-26T08:32:42.636+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-s25-5g-512-gb-12-gb-ram-blue-mobile-phone-m69df8-8850620"
+  },
+  {
+    "key": "poco_c75_5g_4_128",
+    "model": "Poco C75 5G 4/128GB",
+    "amount_inr": 11499,
+    "observed_at": "2026-11-26T08:32:49.285+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-c75-5g-128-gb-4-gb-ram-mobile-phone-green-m9wph2-9074380"
+  },
+  {
+    "key": "oppo_a6_pro_8_128",
+    "model": "Oppo A6 Pro 5G 8/128GB",
+    "amount_inr": 32999,
+    "observed_at": "2026-11-26T08:32:50.743+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-a6-pro-5g-128-gb-8-gb-ram-cappuccino-brown-mobile-phone-mk120d-9709600"
+  },
+  {
+    "key": "oppo_a6_pro_8_256",
+    "model": "Oppo A6 Pro 5G 8/256GB",
+    "amount_inr": 35999,
+    "observed_at": "2026-11-26T08:32:50.870+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-a6-pro-5g-256-gb-8-gb-ram-cappuccino-brown-mobile-phone-mk120d-9709602"
+  },
+  {
+    "key": "samsung_a06_5g_4_64",
+    "model": "Samsung Galaxy A06 5G 4/64GB",
+    "amount_inr": 15999,
+    "observed_at": "2026-11-26T08:32:50.924+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-a06-5g-64-gb-4-gb-ram-grey-mobile-phone-m84eai-8975721"
+  },
+  {
+    "key": "samsung_f16_5g_4_128",
+    "model": "Samsung Galaxy F16 5G 4/128GB",
+    "amount_inr": 12499,
+    "observed_at": "2026-11-26T08:32:52.926+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-f16-5g-128-gb-4-gb-ram-vibing-blue-mobile-phone-mdmvux-9303184"
+  },
+  {
+    "key": "google_pixel_10_pro_16_256",
+    "model": "Google Pixel 10 Pro 16/256GB",
+    "amount_inr": 109999,
+    "observed_at": "2026-11-26T08:32:54.992+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-10-pro-256-gb-16-gb-ram-porcelain-mobile-phone-mejxf9-9345014"
+  },
+  {
+    "key": "google_pixel_10_pro_fold_16_256",
+    "model": "Google Pixel 10 Pro Fold 16/256GB",
+    "amount_inr": 172999,
+    "observed_at": "2026-11-26T08:32:55.614+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-10-pro-fold-256-gb-16-gb-ram-moonstone-mobile-phone-mgeq8s-9519655"
+  },
+  {
+    "key": "poco_m7_5g_6_128",
+    "model": "Poco M7 5G 6/128GB",
+    "amount_inr": 12499,
+    "observed_at": "2026-11-26T08:32:55.813+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-m7-5g-128-gb-6-gb-ram-black-mobile-phone-m7yf8u-8972927"
+  },
+  {
+    "key": "iphone_air_1tb",
+    "model": "iPhone Air 1TB",
+    "amount_inr": 159900,
+    "observed_at": "2026-11-26T08:32:56.052+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-air-1-tb-space-black-mff3zo-9387403"
+  },
+  {
+    "key": "iphone_17e_256",
+    "model": "iPhone 17e 256GB",
+    "amount_inr": 64900,
+    "observed_at": "2026-11-26T08:32:57.057+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-17e-256-gb-black-mmbrg8-9968387"
+  },
+  {
+    "key": "iphone_17e_512",
+    "model": "iPhone 17e 512GB",
+    "amount_inr": 84900,
+    "observed_at": "2026-11-26T08:32:57.128+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-17e-512-gb-black-mmbrg8-9968392"
+  },
+  {
+    "key": "vivo_v60_12_256",
+    "model": "Vivo V60 12/256GB",
+    "amount_inr": 40999,
+    "observed_at": "2026-11-26T08:32:57.825+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-v60-256-gb-12-gb-ram-grey-mobile-phone-meazqc-9322476"
+  },
+  {
+    "key": "vivo_v60_16_512",
+    "model": "Vivo V60 16/512GB",
+    "amount_inr": 45999,
+    "observed_at": "2026-11-26T08:32:58.335+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-v60-512-gb-16-gb-ram-blue-mobile-phone-meazwt-9322478"
+  },
+  {
+    "key": "redmi_15_5g_6_128",
+    "model": "Redmi 15 5G 6/128GB",
+    "amount_inr": 21499,
+    "observed_at": "2026-11-26T08:32:59.675+00:00",
+    "source_url": "https://www.reliancedigital.in/product/redmi-15-5g-128-gb-6-gb-ram-midnight-black-mobile-phone-mev4dq-9347777"
+  },
+  {
+    "key": "redmi_15_5g_8_256",
+    "model": "Redmi 15 5G 8/256GB",
+    "amount_inr": 25499,
+    "observed_at": "2026-11-26T08:32:59.818+00:00",
+    "source_url": "https://www.reliancedigital.in/product/redmi-15-5g-256-gb-8-gb-ram-midnight-black-mobile-phone-mev4jb-9347778"
+  },
+  {
+    "key": "realme_15_pro_8_128",
+    "model": "Realme 15 Pro 5G 8/128GB",
+    "amount_inr": 31999,
+    "observed_at": "2026-11-26T08:33:00.263+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-15-pro-5g-128-gb-8-gb-ram-purple-mobile-phone-mdod9b-9303602"
+  },
+  {
+    "key": "samsung_f56_8_128",
+    "model": "Samsung Galaxy F56 5G 8/128GB",
+    "amount_inr": 24999,
+    "observed_at": "2026-11-26T08:33:01.406+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-f56-5g-128-gb-8-gb-ram-violet-mobile-phone-mdofem-9303675"
+  },
+  {
+    "key": "samsung_f56_8_256",
+    "model": "Samsung Galaxy F56 5G 8/256GB",
+    "amount_inr": 27999,
+    "observed_at": "2026-11-26T08:33:01.541+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-f56-5g-256-gb-8-gb-ram-green-mobile-phone-mdoff5-9303677"
+  },
+  {
+    "key": "samsung_z_flip_7_fe_128",
+    "model": "Samsung Galaxy Z Flip 7 FE 128GB",
+    "amount_inr": 89999,
+    "observed_at": "2026-11-26T08:33:01.913+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-z-flip7-fe-5g-128-gb-8-gb-ram-white-mobile-phone-mcym36-9286496"
+  },
+  {
+    "key": "ipad_11_128_wifi",
+    "model": "iPad 11th gen (A16) 128GB WiFi",
+    "amount_inr": 46990,
+    "observed_at": "2026-11-26T08:33:03.084+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-ipad-a16-11th-gen-2025-2759-cm-1086-inch-wi-fi-tablet-128-gb-pink-m7vtng-8967056"
+  },
+  {
+    "key": "ipad_mini_7_128_wifi",
+    "model": "iPad mini 7 (A17 Pro) 128GB WiFi",
+    "amount_inr": 66400,
+    "observed_at": "2026-11-26T08:35:41.376+00:00",
+    "source_url": "https://www.reliancedigital.in/product/ipad-mini-a17-pro-2024-2108-cm-83-inch-wifi-tablet-128-gb-starlight-m2ebgh-8681310"
+  },
+  {
+    "key": "ipad_air_m3_11_128_wifi",
+    "model": "iPad Air M3 11\" 128GB WiFi",
+    "amount_inr": 55691,
+    "observed_at": "2026-11-26T08:33:03.566+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-ipad-air-m3-2759-cm-11-inch-wi-fi-tablet-128-gb-space-grey-2025-m7vvz1-8967227"
+  },
+  {
+    "key": "ipad_air_m3_13_128_wifi",
+    "model": "iPad Air M3 13\" 128GB WiFi",
+    "amount_inr": 74291,
+    "observed_at": "2026-11-26T08:33:03.998+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-ipad-air-m3-2025-3278-cm-13-inch-wi-fi-tablet-128-gb-space-grey-m7vs1l-8967011"
+  },
+  {
+    "key": "samsung_galaxy_tab_s9_wifi_128",
+    "model": "Samsung Galaxy Tab S9 WiFi 8/128GB",
+    "amount_inr": 67999,
+    "observed_at": "2026-11-26T08:33:04.922+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-tab-s9-2781-cm-11-inch-dynamic-amoled-2x-display-ram-8-gb-rom-128-gb-expandable-s-pen-in-box-wi-fi-tablet-grey-lkv9ii-7532836"
+  },
+  {
+    "key": "samsung_galaxy_buds_3",
+    "model": "Samsung Galaxy Buds 3",
+    "amount_inr": 13999,
+    "observed_at": "2026-11-26T08:33:06.431+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-buds-3-true-wireless-buds-white-lyre9m-7960699"
+  },
+  {
+    "key": "oneplus_pad_2_12_256",
+    "model": "OnePlus Pad 2 12/256GB",
+    "amount_inr": 42999,
+    "observed_at": "2026-11-26T08:33:07.323+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-pad-2-3073-cm-121-inch-12-gb-ram-256-gb-nimbus-gray-wi-fi-tablet-opd2403-in-lyzrd7-8052120"
+  },
+  {
+    "key": "xiaomi_pad_7_8_128",
+    "model": "Xiaomi Pad 7 8/128GB",
+    "amount_inr": 28999,
+    "observed_at": "2026-11-26T08:33:07.494+00:00",
+    "source_url": "https://www.reliancedigital.in/product/xiaomi-pad-7-2844-cm-112-inch-wifi-tablet-128-gb-8-gb-ram-graphite-grey-vhu5252in-m5p82t-8831794"
+  },
+  {
+    "key": "oneplus_buds_3",
+    "model": "OnePlus Buds 3",
+    "amount_inr": 5499,
+    "observed_at": "2026-11-26T08:33:07.533+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-buds-3-bluetooth-earbuds-metallic-gray-e509a-lsbegb-7536347"
+  },
+  {
+    "key": "oneplus_buds_pro_3",
+    "model": "OnePlus Buds Pro 3",
+    "amount_inr": 12999,
+    "observed_at": "2026-11-26T08:33:07.946+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-buds-pro-3-tws-earbuds-lunar-radiance-m0zayo-8593061"
+  },
+  {
+    "key": "cmf_buds_pro_2",
+    "model": "CMF Buds Pro 2",
+    "amount_inr": 4299,
+    "observed_at": "2026-11-26T08:33:09.130+00:00",
+    "source_url": "https://www.reliancedigital.in/product/cmf-buds-pro-2-tws-earbuds-dark-grey-msyr4i-10469585"
+  },
+  {
+    "key": "redmi_buds_6",
+    "model": "Redmi Buds 6",
+    "amount_inr": 2999,
+    "observed_at": "2026-11-26T08:33:09.193+00:00",
+    "source_url": "https://www.reliancedigital.in/product/redmi-buds-6-true-wirelss-earbuds-spectre-black-m4jshg-8765623"
+  },
+  {
+    "key": "oppo_f33_pro_5g_8_128",
+    "model": "Oppo F33 Pro 5G 8/128GB",
+    "amount_inr": 39999,
+    "observed_at": "2026-11-26T08:33:09.412+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-f33-pro-5g-128-gb-8-gb-ram-passion-red-mobile-phone-mo15q4-10019331"
+  },
+  {
+    "key": "oppo_f33_pro_5g_8_256",
+    "model": "Oppo F33 Pro 5G 8/256GB",
+    "amount_inr": 43999,
+    "observed_at": "2026-11-26T08:33:09.617+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-f33-pro-5g-256-gb-8-gb-ram-passion-red-mobile-phone-mo15q4-10019338"
+  },
+  {
+    "key": "oppo_k14x_5g_4_64",
+    "model": "Oppo K14x 5G 4/64GB",
+    "amount_inr": 18999,
+    "observed_at": "2026-11-26T08:33:10.850+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-k14x-5g-64-gb-4-gb-ram-prism-violet-mobile-phone-mnd10i-9996248"
+  },
+  {
+    "key": "oppo_k14x_5g_4_128",
+    "model": "Oppo K14x 5G 4/128GB",
+    "amount_inr": 21999,
+    "observed_at": "2026-11-26T08:33:10.915+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-k14x-5g-128-gb-4-gb-ram-prism-violet-mobile-phone-mljfiy-9902133"
+  },
+  {
+    "key": "oppo_k14x_5g_6_128",
+    "model": "Oppo K14x 5G 6/128GB",
+    "amount_inr": 24999,
+    "observed_at": "2026-11-26T08:33:11.146+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-k14x-5g-128-gb-6-gb-ram-icy-blue-mobile-phone-mljfiy-9902130"
+  },
+  {
+    "key": "oppo_k14_5g_6_128",
+    "model": "Oppo K14 5G 6/128GB",
+    "amount_inr": 25999,
+    "observed_at": "2026-11-26T08:33:11.153+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-k14-5g-128-gb-6-gb-ram-icy-blue-mobile-phone-mmyf4x-9989643"
+  },
+  {
+    "key": "oppo_k14_5g_8_256",
+    "model": "Oppo K14 5G 8/256GB",
+    "amount_inr": 29999,
+    "observed_at": "2026-11-26T08:33:11.384+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-k14-5g-256-gb-8-gb-ram-prism-violet-mobile-phone-mqgie5-10186090"
+  },
+  {
+    "key": "oppo_a6x_5g_4_64",
+    "model": "Oppo A6x 5G 4/64GB",
+    "amount_inr": 19999,
+    "observed_at": "2026-11-26T08:33:12.217+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-a6x-5g-64-gb-4-gb-ram-olive-green-mobile-phone-mio7ey-9660357"
+  },
+  {
+    "key": "oppo_a6x_5g_4_128",
+    "model": "Oppo A6x 5G 4/128GB",
+    "amount_inr": 23999,
+    "observed_at": "2026-11-26T08:33:12.505+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-a6x-5g-128-gb-4-gb-ram-olive-green-mobile-phone-mio7ey-9660362"
+  },
+  {
+    "key": "oppo_a6x_5g_6_128",
+    "model": "Oppo A6x 5G 6/128GB",
+    "amount_inr": 26999,
+    "observed_at": "2026-11-26T08:33:12.903+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-a6x-5g-128-gb-6-gb-ram-ice-blue-mobile-phone-mio7ey-9660363"
+  },
+  {
+    "key": "oppo_a6_5g_4_128",
+    "model": "Oppo A6 5G 4/128GB",
+    "amount_inr": 29999,
+    "observed_at": "2026-11-26T08:33:12.967+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-a6-5g-128-gb-4-gb-ram-ice-white-mobile-phone-mkh7dd-9724762"
+  },
+  {
+    "key": "oppo_a6_5g_6_128",
+    "model": "Oppo A6 5G 6/128GB",
+    "amount_inr": 31999,
+    "observed_at": "2026-11-26T08:33:13.243+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-a6-5g-128-gb-6-gb-ram-sapphire-blue-mobile-phone-mkh7dd-9724765"
+  },
+  {
+    "key": "oppo_a6_5g_6_256",
+    "model": "Oppo A6 5G 6/256GB",
+    "amount_inr": 35999,
+    "observed_at": "2026-11-26T08:33:13.976+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-a6-5g-256-gb-6-gb-ram-ice-white-mobile-phone-mkh7df-9724767"
+  },
+  {
+    "key": "redmi_note_15_5g_8_128",
+    "model": "Redmi Note 15 5G (8GB/128GB)",
+    "amount_inr": 28999,
+    "observed_at": "2026-11-26T08:33:14.319+00:00",
+    "source_url": "https://www.reliancedigital.in/product/redmi-note-15-5g-128-gb-8-gb-ram-mist-purple-mobile-phone-mk2lxo-9712884"
+  },
+  {
+    "key": "redmi_note_15_5g_8_256",
+    "model": "Redmi Note 15 5G (8GB/256GB)",
+    "amount_inr": 31999,
+    "observed_at": "2026-11-26T08:33:14.576+00:00",
+    "source_url": "https://www.reliancedigital.in/product/redmi-note-15-5g-256-gb-8-gb-ram-black-mobile-phone-mk2lxq-9712885"
+  },
+  {
+    "key": "redmi_note_15_pro_5g_8_128",
+    "model": "Redmi Note 15 Pro 5G (8GB/128GB)",
+    "amount_inr": 31999,
+    "observed_at": "2026-11-26T08:33:14.805+00:00",
+    "source_url": "https://www.reliancedigital.in/product/redmi-note-15-pro-5g-128-gb-8-gb-ram-silver-ash-mobile-phone-ml5459-9870278"
+  },
+  {
+    "key": "redmi_note_15_pro_5g_8_256",
+    "model": "Redmi Note 15 Pro 5G (8GB/256GB)",
+    "amount_inr": 34999,
+    "observed_at": "2026-11-26T08:33:15.422+00:00",
+    "source_url": "https://www.reliancedigital.in/product/redmi-note-15-pro-5g-256-gb-8-gb-ram-mirage-blue-mobile-phone-ml5459-9870275"
+  },
+  {
+    "key": "poco_c71_4_64",
+    "model": "Poco C71 4GB/64GB",
+    "amount_inr": 8999,
+    "observed_at": "2026-11-26T08:33:16.551+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-c71-64-gb-4-gb-ram-black-mobile-phone-m91auu-9052271"
+  },
+  {
+    "key": "poco_c71_6_128",
+    "model": "Poco C71 6GB/128GB",
+    "amount_inr": 9999,
+    "observed_at": "2026-11-26T08:33:16.910+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-c71-128-gb-6-gb-ram-blue-mobile-phone-m91av1-9052272"
+  },
+  {
+    "key": "poco_c85_5g_6_128",
+    "model": "Poco C85 5G 6GB/128GB",
+    "amount_inr": 17999,
+    "observed_at": "2026-11-26T08:33:17.288+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-c85-5g-128-gb-6-gb-ram-green-mobile-phone-mj70to-9691437"
+  },
+  {
+    "key": "poco_c85_5g_8_128",
+    "model": "Poco C85 5G 8GB/128GB",
+    "amount_inr": 19499,
+    "observed_at": "2026-11-26T08:33:18.325+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-c85-5g-128-gb-8-gb-ram-purple-mobile-phone-mj70to-9691157"
+  },
+  {
+    "key": "poco_m8_5g_6_128",
+    "model": "Poco M8 5G 6GB/128GB",
+    "amount_inr": 24999,
+    "observed_at": "2026-11-26T08:33:19.677+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-m8-5g-128-gb-6-gb-ram-blue-mobile-phone-mkb4ye-9720942"
+  },
+  {
+    "key": "poco_m8_5g_8_256",
+    "model": "Poco M8 5G 8GB/256GB",
+    "amount_inr": 28999,
+    "observed_at": "2026-11-26T08:33:20.582+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-m8-5g-256-gb-8-gb-ram-silver-mobile-phone-mkb4ye-9720943"
+  },
+  {
+    "key": "oneplus_nord_ce_6_lite_8_256",
+    "model": "OnePlus Nord CE 6 Lite 8/256GB",
+    "amount_inr": 34999,
+    "observed_at": "2026-11-26T08:33:22.684+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-nord-ce6-lite-5g-256-gb-8-gb-ram-vivid-mint-mobile-phone-mov48w-10057360"
+  },
+  {
+    "key": "google_pixel_10a_256",
+    "model": "Google Pixel 10a 256GB",
+    "amount_inr": 49999,
+    "observed_at": "2026-11-26T08:33:22.747+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-10a-256-gb-8-gb-ram-obsidian-mobile-phone-mls6bx-9927168"
+  },
+  {
+    "key": "nothing_phone_4a_8_128",
+    "model": "Nothing Phone (4a) 8GB/128GB",
+    "amount_inr": 44999,
+    "observed_at": "2026-11-26T08:33:22.912+00:00",
+    "source_url": "https://www.reliancedigital.in/product/nothing-phone-4a-5g-128-gb-8-gb-ram-blue-mobile-phone-mmeruy-9974696"
+  },
+  {
+    "key": "nothing_phone_4a_8_256",
+    "model": "Nothing Phone (4a) 8GB/256GB",
+    "amount_inr": 49999,
+    "observed_at": "2026-11-26T08:33:23.195+00:00",
+    "source_url": "https://www.reliancedigital.in/product/nothing-phone-4a-5g-256-gb-8-gb-ram-blue-mobile-phone-mmeruy-9974691"
+  },
+  {
+    "key": "nothing_phone_4a_12_256",
+    "model": "Nothing Phone (4a) 12GB/256GB",
+    "amount_inr": 50999,
+    "observed_at": "2026-11-26T08:33:24.051+00:00",
+    "source_url": "https://www.reliancedigital.in/product/nothing-phone-4a-5g-256-gb-12-gb-ram-blue-mobile-phone-mmerv2-9974701"
+  },
+  {
+    "key": "nothing_phone_4a_pro_12_256",
+    "model": "Nothing Phone (4a) Pro 12GB/256GB",
+    "amount_inr": 59999,
+    "observed_at": "2026-11-26T08:33:24.749+00:00",
+    "source_url": "https://www.reliancedigital.in/product/nothing-phone-4a-pro-5g-256-gb-12-gb-ram-silver-mobile-phone-mmncz1-9983734"
+  },
+  {
+    "key": "samsung_a57_5g_12_256",
+    "model": "Samsung Galaxy A57 5G 12/256GB",
+    "amount_inr": 76499,
+    "observed_at": "2026-11-26T08:36:20.547+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-a57-5g-256-gb-12-gb-ram-awesome-lilac-mobile-phone-mnacdr-9995157"
+  },
+  {
+    "key": "ipad_11_256_wifi",
+    "model": "iPad 11th gen (A16) 256GB WiFi",
+    "amount_inr": 59999,
+    "observed_at": "2026-11-26T08:35:25.864+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-ipad-a16-11th-gen-2025-2759-cm-1086-inch-wi-fi-tablet-256-gb-pink-m7vtnk-8967063"
+  },
+  {
+    "key": "ipad_air_m4_11_128_wifi",
+    "model": "iPad Air M4 11\" 128GB WiFi",
+    "amount_inr": 85400,
+    "observed_at": "2026-11-26T08:33:27.770+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-ipad-air-m4-2759-cm-11-inch-wi-fi-tablet-128-gb-space-grey-2026-mh304hna-mmai6w-9967316"
+  },
+  {
+    "key": "ipad_air_m4_13_128_wifi",
+    "model": "iPad Air M4 13\" 128GB WiFi",
+    "amount_inr": 113900,
+    "observed_at": "2026-11-26T08:33:28.133+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-ipad-air-m4-3278-cm-13-inch-wi-fi-tablet-128-gb-blue-2026-mh5p4hna-mmaivc-9967352"
+  },
+  {
+    "key": "ipad_pro_m5_11_256_wifi",
+    "model": "iPad Pro M5 11\" 256GB WiFi",
+    "amount_inr": 132900,
+    "observed_at": "2026-11-26T08:33:28.296+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-ipad-pro-m5-2794-cm-11-inch-wifi-tablet-with-standard-glass-256-gb-silver-2025-mgtcsm-9550220"
+  },
+  {
+    "key": "ipad_pro_m5_13_256_wifi",
+    "model": "iPad Pro M5 13\" 256GB WiFi",
+    "amount_inr": 189900,
+    "observed_at": "2026-11-26T08:33:28.331+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-ipad-pro-m5-3302-cm-13-inch-wifi-tablet-with-standard-glass-256-gb-silver-2025-mgt8bx-9550060"
+  },
+  {
+    "key": "lenovo_idea_tab_pro_8_128",
+    "model": "Lenovo Idea Tab Pro 8/128GB WiFi",
+    "amount_inr": 31999,
+    "observed_at": "2026-11-26T08:33:28.413+00:00",
+    "source_url": "https://www.reliancedigital.in/product/lenovo-idea-tab-pro-3225-cm-127-inch-wifi-tablet-with-pen-128-gb-8-gb-ram-luna-grey-zae40199in-m8n642-9021119"
+  },
+  {
+    "key": "oneplus_pad_3_12_256",
+    "model": "OnePlus Pad 3 12/256GB",
+    "amount_inr": 49999,
+    "observed_at": "2026-11-26T08:33:30.196+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-pad-3-3352-cm-132-inch-12-gb-ram-256-gb-frosted-silver-wi-fi-tablet-opd2415-in-mev9ws-9347792"
+  },
+  {
+    "key": "oneplus_pad_4_12_512",
+    "model": "OnePlus Pad 4 12GB/512GB",
+    "amount_inr": 67999,
+    "observed_at": "2026-11-26T08:33:30.813+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-pad-4-3352-cm-132-inch-12-gb-ram-512-gb-dune-glow-wi-fi-tablet-opd2514-mor2jm-10054353"
+  },
+  {
+    "key": "oneplus_pad_4_8_256",
+    "model": "OnePlus Pad 4 8GB/256GB",
+    "amount_inr": 62999,
+    "observed_at": "2026-11-26T08:33:30.848+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-pad-4-3352-cm-132-inch-8-gb-ram-256-gb-dune-glow-wi-fi-tablet-opd2514-mor2jl-10054351"
+  },
+  {
+    "key": "redmi_pad_2_4_128",
+    "model": "Redmi Pad 2 4GB/128GB",
+    "amount_inr": 20999,
+    "observed_at": "2026-11-26T08:33:31.892+00:00",
+    "source_url": "https://www.reliancedigital.in/product/redmi-pad-2-2794-cm-11-inch-wi-fi-tablet-4-gb-ram-128-gb-graphite-grey-vhu5784in-mca5cw-9267215"
+  },
+  {
+    "key": "vivo_x300_ultra_16_512",
+    "model": "Vivo X300 Ultra 16GB/512GB",
+    "amount_inr": 159999,
+    "observed_at": "2026-11-26T08:33:35.462+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-x300-ultra-5g-512-gb-16-gb-ram-victory-green-mobile-phone-mowuvn-10060598"
+  },
+  {
+    "key": "vivo_x300_fe_12_256",
+    "model": "Vivo X300 FE 12GB/256GB",
+    "amount_inr": 94999,
+    "observed_at": "2026-11-26T08:33:35.483+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-x300-fe-5g-256-gb-12-gb-ram-lilac-purple-mobile-phone-mowuvm-10060599"
+  },
+  {
+    "key": "vivo_x300_fe_12_512",
+    "model": "Vivo X300 FE 12GB/512GB",
+    "amount_inr": 99999,
+    "observed_at": "2026-11-26T08:33:35.670+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-x300-fe-5g-512-gb-12-gb-ram-lilac-purple-mobile-phone-mowuvn-10060600"
+  },
+  {
+    "key": "vivo_v70_8_256",
+    "model": "Vivo V70 8GB/256GB",
+    "amount_inr": 59999,
+    "observed_at": "2026-11-26T08:33:35.757+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-v70-256-gb-8-gb-ram-passion-red-mobile-phone-mlus9f-9927807"
+  },
+  {
+    "key": "vivo_v70_12_256",
+    "model": "Vivo V70 12GB/256GB",
+    "amount_inr": 64999,
+    "observed_at": "2026-11-26T08:33:35.864+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-v70-256-gb-12-gb-ram-lemon-yellow-mobile-phone-mlus9i-9927818"
+  },
+  {
+    "key": "vivo_v70_elite_12_512",
+    "model": "Vivo V70 Elite 12GB/512GB",
+    "amount_inr": 61999,
+    "observed_at": "2026-11-26T08:33:37.212+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-v70-elite-512-gb-12-gb-ram-passion-red-mobile-phone-mlus9f-9927811"
+  },
+  {
+    "key": "vivo_y19s_5g_4_64",
+    "model": "Vivo Y19s 5G (4GB/64GB)",
+    "amount_inr": 18499,
+    "observed_at": "2026-11-26T08:33:38.092+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y19s-5g-64-gb-4-gb-ram-titanium-silver-mobile-phone-mhsr1e-9571286"
+  },
+  {
+    "key": "vivo_y19s_5g_4_128",
+    "model": "Vivo Y19s 5G (4GB/128GB)",
+    "amount_inr": 22499,
+    "observed_at": "2026-11-26T08:33:38.189+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y19s-5g-128-gb-4-gb-ram-titanium-silver-mobile-phone-mhsr6w-9571288"
+  },
+  {
+    "key": "vivo_y21_5g_4_128",
+    "model": "Vivo Y21 5G (4GB/128GB)",
+    "amount_inr": 23999,
+    "observed_at": "2026-11-26T08:33:38.255+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y21-5g-128-gb-4-gb-ram-midnight-blue-mobile-phone-mosi7d-10055161"
+  },
+  {
+    "key": "vivo_y21_5g_6_128",
+    "model": "Vivo Y21 5G (6GB/128GB)",
+    "amount_inr": 27999,
+    "observed_at": "2026-11-26T08:33:38.458+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y21-5g-128-gb-6-gb-ram-midnight-blue-mobile-phone-mosi7d-10055154"
+  },
+  {
+    "key": "vivo_y21_5g_8_128",
+    "model": "Vivo Y21 5G (8GB/128GB)",
+    "amount_inr": 31999,
+    "observed_at": "2026-11-26T08:33:38.932+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y21-5g-128-gb-8-gb-ram-midnight-blue-mobile-phone-mosi7e-10055167"
+  },
+  {
+    "key": "vivo_y11_5g_4_64",
+    "model": "Vivo Y11 5G (4GB/64GB)",
+    "amount_inr": 18999,
+    "observed_at": "2026-11-26T08:33:39.751+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y11-5g-64-gb-4-gb-ram-sunrise-gold-mobile-phone-mosi7d-10055157"
+  },
+  {
+    "key": "vivo_y11_5g_4_128",
+    "model": "Vivo Y11 5G (4GB/128GB)",
+    "amount_inr": 22499,
+    "observed_at": "2026-11-26T08:33:39.978+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y11-5g-128-gb-4-gb-ram-sunrise-gold-mobile-phone-mosi7d-10055152"
+  },
+  {
+    "key": "vivo_y51_pro_5g_8_128",
+    "model": "Vivo Y51 Pro 5G (8GB/128GB)",
+    "amount_inr": 34999,
+    "observed_at": "2026-11-26T08:33:40.180+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y51-pro-128-gb-8-gb-ram-noble-gold-mobile-phone-mmlwb7-9982219"
+  },
+  {
+    "key": "vivo_y51_pro_5g_8_256",
+    "model": "Vivo Y51 Pro 5G (8GB/256GB)",
+    "amount_inr": 37999,
+    "observed_at": "2026-11-26T08:33:40.363+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y51-pro-256-gb-8-gb-ram-noble-gold-mobile-phone-mmlwb6-9982246"
+  },
+  {
+    "key": "vivo_t5x_5g_6_128",
+    "model": "Vivo T5x 5G (6GB/128GB)",
+    "amount_inr": 27999,
+    "observed_at": "2026-11-26T08:33:41.238+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-t5x-5g-128-gb-6-gb-ram-cosmic-green-mobile-phone-mvf4hk-10789147"
+  },
+  {
+    "key": "vivo_t5x_5g_8_128",
+    "model": "Vivo T5x 5G (8GB/128GB)",
+    "amount_inr": 30999,
+    "observed_at": "2026-11-26T08:33:41.406+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-t5x-5g-128-gb-8-gb-ram-star-silver-mobile-phone-mmykeg-9989698"
+  },
+  {
+    "key": "vivo_t5x_5g_8_256",
+    "model": "Vivo T5x 5G (8GB/256GB)",
+    "amount_inr": 34999,
+    "observed_at": "2026-11-26T08:33:41.696+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-t5x-5g-256-gb-8-gb-ram-cyber-green-mobile-phone-mmykeh-9989695"
+  },
+  {
+    "key": "iqoo_15r_8_256",
+    "model": "iQOO 15R 8/256GB",
+    "amount_inr": 53999,
+    "observed_at": "2026-11-26T08:33:43.636+00:00",
+    "source_url": "https://www.reliancedigital.in/product/iqoo-15r-5g-256-gb-8-gb-ram-dark-knight-mobile-phone-ms8tso-10375030"
+  },
+  {
+    "key": "iqoo_15r_12_512",
+    "model": "iQOO 15R 12/512GB",
+    "amount_inr": 66999,
+    "observed_at": "2026-11-26T08:33:44.039+00:00",
+    "source_url": "https://www.reliancedigital.in/product/iqoo-15r-5g-512-gb-12-gb-ram-triumph-silver-mobile-phone-ms8tsn-10375041"
+  },
+  {
+    "key": "realme_15t_5g_12_256",
+    "model": "Realme 15T 5G (12GB/256GB)",
+    "amount_inr": 30999,
+    "observed_at": "2026-11-26T08:33:45.422+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-15t-5g-256-gb-12-gb-ram-blue-mobile-phone-mf6i3p-9362961"
+  },
+  {
+    "key": "realme_16t_5g_6_128",
+    "model": "Realme 16T 5G (6GB/128GB)",
+    "amount_inr": 30999,
+    "observed_at": "2026-11-26T08:33:45.861+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16t-5g-6-gb-ram-128-gb-mobile-phone-starlight-black-mpl3la-10082641"
+  },
+  {
+    "key": "realme_16t_5g_8_128",
+    "model": "Realme 16T 5G (8GB/128GB)",
+    "amount_inr": 30399,
+    "observed_at": "2026-11-26T08:33:45.984+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16t-5g-8-gb-ram-128-gb-mobile-phone-starlight-red-mpl3lb-10083388"
+  },
+  {
+    "key": "realme_16t_5g_8_256",
+    "model": "Realme 16T 5G (8GB/256GB)",
+    "amount_inr": 35999,
+    "observed_at": "2026-11-26T08:33:46.298+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16t-5g-8-gb-ram-256-gb-mobile-phone-aurora-green-mpl3lb-10083199"
+  },
+  {
+    "key": "realme_gt_7_5g_12_256",
+    "model": "Realme GT 7 5G (12GB/256GB)",
+    "amount_inr": 39999,
+    "observed_at": "2026-11-26T08:33:46.312+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-gt-7-5g-256-gb-12-gb-ram-black-mobile-phone-mbgbcn-9247300"
+  },
+  {
+    "key": "realme_gt_7_5g_12_512",
+    "model": "Realme GT 7 5G (12GB/512GB)",
+    "amount_inr": 43999,
+    "observed_at": "2026-11-26T08:33:47.300+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-gt-7-5g-512-gb-12-gb-ram-blue-mobile-phone-mbgbcn-9247298"
+  },
+  {
+    "key": "realme_gt_7t_5g_8_256",
+    "model": "Realme GT 7T 5G (8GB/256GB)",
+    "amount_inr": 34999,
+    "observed_at": "2026-11-26T08:33:47.705+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-gt-7t-5g-256-gb-8-gb-ram-black-mobile-phone-mbgan1-9247286"
+  },
+  {
+    "key": "realme_gt_7t_5g_12_256",
+    "model": "Realme GT 7T 5G (12GB/256GB)",
+    "amount_inr": 37999,
+    "observed_at": "2026-11-26T08:33:47.822+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-gt-7t-5g-256-gb-12-gb-ram-blue-mobile-phone-mbgan1-9247285"
+  },
+  {
+    "key": "realme_gt_7t_5g_12_512",
+    "model": "Realme GT 7T 5G (12GB/512GB)",
+    "amount_inr": 41999,
+    "observed_at": "2026-11-26T08:33:47.858+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-gt-7t-5g-512-gb-12-gb-ram-yellow-mobile-phone-mbgbcr-9247302"
+  },
+  {
+    "key": "realme_p4_5g_6_128",
+    "model": "Realme P4 5G (6GB/128GB)",
+    "amount_inr": 18499,
+    "observed_at": "2026-11-26T08:33:47.930+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-p4-5g-128-gb-6-gb-ram-blue-mobile-phone-mf58wq-9352783"
+  },
+  {
+    "key": "realme_p4_5g_8_128",
+    "model": "Realme P4 5G (8GB/128GB)",
+    "amount_inr": 19499,
+    "observed_at": "2026-11-26T08:33:48.146+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-p4-5g-128-gb-8-gb-ram-red-mobile-phone-mf58x1-9352785"
+  },
+  {
+    "key": "realme_p4_5g_8_256",
+    "model": "Realme P4 5G (8GB/256GB)",
+    "amount_inr": 21499,
+    "observed_at": "2026-11-26T08:33:48.209+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-p4-5g-256-gb-8-gb-ram-red-mobile-phone-mf5935-9352787"
+  },
+  {
+    "key": "realme_p4_lite_5g_6_128",
+    "model": "Realme P4 Lite 5G (6GB/128GB)",
+    "amount_inr": 15999,
+    "observed_at": "2026-11-26T08:33:51.262+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-p4-lite-5g-128-gb-6-gb-ram-mosaic-green-mobile-phone-mn8rz6-9994537"
+  },
+  {
+    "key": "oppo_reno_15_pro_mini_12_256",
+    "model": "Oppo Reno 15 Pro Mini 5G 12/256GB",
+    "amount_inr": 59999,
+    "observed_at": "2026-11-26T08:33:52.592+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-reno15pro-mini-5g-256-gb-12-gb-ram-crystal-pink-mobile-phone-mlkxwi-9922321"
+  },
+  {
+    "key": "oppo_find_x9s_12_256",
+    "model": "Oppo Find X9s 12/256GB",
+    "amount_inr": 84999,
+    "observed_at": "2026-11-26T08:33:52.812+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-find-x9s-5g-256-gb-12-gb-ram-mobile-phone-sunset-orange-mpgjdd-10076908"
+  },
+  {
+    "key": "oppo_find_x9s_12_512",
+    "model": "Oppo Find X9s 12/512GB",
+    "amount_inr": 94999,
+    "observed_at": "2026-11-26T08:33:53.505+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-find-x9s-5g-512-gb-12-gb-ram-mobile-phone-midnight-grey-mpgjdd-10076905"
+  },
+  {
+    "key": "oppo_reno_16_8_256",
+    "model": "Oppo Reno 16 5G 8/256GB",
+    "amount_inr": 72999,
+    "observed_at": "2026-11-26T08:33:54.283+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-reno16-256-gb-8-gb-ram-twilight-violet-mobile-phone-mr38c9-10252678"
+  },
+  {
+    "key": "oppo_reno_16_12_256",
+    "model": "Oppo Reno 16 5G 12/256GB",
+    "amount_inr": 79999,
+    "observed_at": "2026-11-26T08:33:54.624+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-reno16-256-gb-12-gb-ram-starry-white-mobile-phone-mr38c9-10252680"
+  },
+  {
+    "key": "oppo_reno_16c_8_128",
+    "model": "Oppo Reno 16C 5G 8/128GB",
+    "amount_inr": 52999,
+    "observed_at": "2026-11-26T08:33:55.178+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-reno16c-128-gb-8-gb-ram-starry-white-mobile-phone-mr38c9-10252687"
+  },
+  {
+    "key": "oppo_reno_16c_8_256",
+    "model": "Oppo Reno 16C 5G 8/256GB",
+    "amount_inr": 57998,
+    "observed_at": "2026-11-26T08:33:55.205+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-reno16c-256-gb-8-gb-ram-stellar-purple-mobile-phone-mr38c9-10252684"
+  },
+  {
+    "key": "oppo_reno_16c_12_256",
+    "model": "Oppo Reno 16C 5G 12/256GB",
+    "amount_inr": 62999,
+    "observed_at": "2026-11-26T08:33:55.206+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-reno16c-256-gb-12-gb-ram-starry-white-mobile-phone-mr38c9-10252682"
+  },
+  {
+    "key": "redmi_15c_5g_8_128",
+    "model": "Redmi 15C 5G 8/128GB",
+    "amount_inr": 22499,
+    "observed_at": "2026-11-26T08:33:57.877+00:00",
+    "source_url": "https://www.reliancedigital.in/product/redmi-15c-5g-128-gb-8-gb-ram-dusk-purple-mobile-phone-mix3xv-9673469"
+  },
+  {
+    "key": "realme_16_pro_5g_8_128",
+    "model": "Realme 16 Pro 5G (8GB/128GB)",
+    "amount_inr": 34999,
+    "observed_at": "2026-11-26T08:33:58.367+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16-pro-5g-128-gb-8-gb-ram-master-gold-mobile-phone-mk2i9u-9712842"
+  },
+  {
+    "key": "realme_16_pro_5g_8_256",
+    "model": "Realme 16 Pro 5G (8GB/256GB)",
+    "amount_inr": 36999,
+    "observed_at": "2026-11-26T08:33:58.450+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16-pro-5g-256-gb-8-gb-ram-pebble-grey-mobile-phone-mk2i9v-9712839"
+  },
+  {
+    "key": "realme_16_pro_5g_12_256",
+    "model": "Realme 16 Pro 5G (12GB/256GB)",
+    "amount_inr": 39999,
+    "observed_at": "2026-11-26T08:33:58.463+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16-pro-5g-256-gb-12-gb-ram-master-gold-mobile-phone-mk2i9u-9712840"
+  },
+  {
+    "key": "vivo_s2_8_128",
+    "model": "Vivo S2 5G 8/128GB",
+    "amount_inr": 42999,
+    "observed_at": "2026-11-26T08:34:00.508+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-s2-5g-128-gb-8-gb-ram-regal-bronze-mobile-phone-msh7pa-10386880"
+  },
+  {
+    "key": "vivo_s2_8_256",
+    "model": "Vivo S2 5G 8/256GB",
+    "amount_inr": 48999,
+    "observed_at": "2026-11-26T08:34:00.529+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-s2-5g-256-gb-8-gb-ram-sapphire-blue-mobile-phone-msh7p8-10386881"
+  },
+  {
+    "key": "vivo_t5_lite_5g_4_128",
+    "model": "Vivo T5 Lite 5G 4/128GB",
+    "amount_inr": 20499,
+    "observed_at": "2026-11-26T08:34:00.950+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-t5-lite-5g-128-gb-4-gb-ram-twilight-shadow-mobile-phone-mrvxi1-10320952"
+  },
+  {
+    "key": "vivo_t5_lite_5g_6_128",
+    "model": "Vivo T5 Lite 5G 6/128GB",
+    "amount_inr": 22999,
+    "observed_at": "2026-11-26T08:34:00.976+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-t5-lite-5g-128-gb-6-gb-ram-wave-blue-mobile-phone-mrvxi4-10320957"
+  },
+  {
+    "key": "vivo_t5_lite_5g_6_256",
+    "model": "Vivo T5 Lite 5G 6/256GB",
+    "amount_inr": 26999,
+    "observed_at": "2026-11-26T08:34:00.992+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-t5-lite-5g-256-gb-6-gb-ram-wave-blue-mobile-phone-mrvxi1-10320951"
+  },
+  {
+    "key": "iqoo_z11_lite_5g_6_128",
+    "model": "iQOO Z11 Lite 5G 6/128GB",
+    "amount_inr": 22499,
+    "observed_at": "2026-11-26T08:34:02.496+00:00",
+    "source_url": "https://www.reliancedigital.in/product/iqoo-z11-lite-5g-128-gb-6-gb-ram-solar-flame-mobile-phone-mu43sh-10620104"
+  },
+  {
+    "key": "vivo_y400_pro_5g_8_128",
+    "model": "Vivo Y400 Pro 5G 8/128GB",
+    "amount_inr": 25999,
+    "observed_at": "2026-11-26T08:34:03.954+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y400-pro-5g-128-gb-8-gb-ram-fest-gold-mobile-phone-mc8xri-9267108"
+  },
+  {
+    "key": "vivo_y400_pro_5g_8_256",
+    "model": "Vivo Y400 Pro 5G 8/256GB",
+    "amount_inr": 27999,
+    "observed_at": "2026-11-26T08:34:04.083+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y400-pro-5g-256-gb-8-gb-ram-fest-gold-mobile-phone-mc8x1v-9267096"
+  },
+  {
+    "key": "samsung_z_fold_8_256",
+    "model": "Samsung Galaxy Z Fold8 12GB/256GB",
+    "amount_inr": 179999,
+    "observed_at": "2026-11-26T08:34:04.812+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-z-fold8-5g-256-gb-12-gb-ram-lavender-mobile-phone-mrxfux-10321899"
+  },
+  {
+    "key": "samsung_z_fold_8_512",
+    "model": "Samsung Galaxy Z Fold8 12GB/512GB",
+    "amount_inr": 199999,
+    "observed_at": "2026-11-26T08:34:05.217+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-z-fold8-5g-512-gb-12-gb-ram-lavender-mobile-phone-mrxfuy-10321902"
+  },
+  {
+    "key": "samsung_z_fold_8_1tb",
+    "model": "Samsung Galaxy Z Fold8 16GB/1TB",
+    "amount_inr": 239999,
+    "observed_at": "2026-11-26T08:34:05.446+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-z-fold8-5g-1-tb-16-gb-ram-lavender-mobile-phone-mrxfuz-10321904"
+  },
+  {
+    "key": "samsung_z_fold_8_ultra_256",
+    "model": "Samsung Galaxy Z Fold8 Ultra 12GB/256GB",
+    "amount_inr": 199999,
+    "observed_at": "2026-11-26T08:34:05.529+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-z-fold-8-ultra-5g-256-gb-12-gb-ram-with-galaxy-ai-now-nudge-photo-assist-customised-processor-cream-mobile-phone-mrxd46-10321812"
+  },
+  {
+    "key": "samsung_z_fold_8_ultra_512",
+    "model": "Samsung Galaxy Z Fold8 Ultra 12GB/512GB",
+    "amount_inr": 219999,
+    "observed_at": "2026-11-26T08:34:06.445+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-z-fold-8-ultra-5g-512-gb-12-gb-ram-with-galaxy-ai-now-nudge-photo-assist-customised-processor-cream-mobile-phone-mrxd46-10321808"
+  },
+  {
+    "key": "samsung_z_fold_8_ultra_1tb",
+    "model": "Samsung Galaxy Z Fold8 Ultra 16GB/1TB",
+    "amount_inr": 259999,
+    "observed_at": "2026-11-26T08:34:06.582+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-z-fold-8-ultra-5g-1tb-16-gb-ram-with-galaxy-ai-now-nudge-photo-assist-customised-processor-violet-shadow-mobile-phone-mrxd47-10321816"
+  },
+  {
+    "key": "samsung_z_flip_8_256",
+    "model": "Samsung Galaxy Z Flip8 12GB/256GB",
+    "amount_inr": 124999,
+    "observed_at": "2026-11-26T08:37:13.773+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-z-flip8-5g-256-gb-12-gb-ram-pink-mobile-phone-mrxdw1-10321857"
+  },
+  {
+    "key": "samsung_z_flip_8_512",
+    "model": "Samsung Galaxy Z Flip8 12GB/512GB",
+    "amount_inr": 144999,
+    "observed_at": "2026-11-26T08:34:07.261+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-z-flip8-5g-512-gb-12-gb-ram-graphite-mobile-phone-mrxdza-10321860"
+  },
+  {
+    "key": "nothing_phone_4b_8_128",
+    "model": "Nothing Phone (4b) 8GB/128GB",
+    "amount_inr": 39999,
+    "observed_at": "2026-11-26T08:34:08.263+00:00",
+    "source_url": "https://www.reliancedigital.in/product/nothing-phone-4b-128-gb-8-gb-ram-black-mobile-phone-mrj5mp-10305138"
+  },
+  {
+    "key": "nothing_phone_4b_8_256",
+    "model": "Nothing Phone (4b) 8GB/256GB",
+    "amount_inr": 40999,
+    "observed_at": "2026-11-26T08:34:08.288+00:00",
+    "source_url": "https://www.reliancedigital.in/product/nothing-phone-4b-256-gb-8-gb-ram-blue-mobile-phone-mrj5u4-10305143"
+  },
+  {
+    "key": "realme_16x_5g_4_128",
+    "model": "Realme 16x 5G 4/128GB",
+    "amount_inr": 26999,
+    "observed_at": "2026-11-26T08:34:11.185+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16x-5g-128-gb-4-gb-ram-glory-white-mobile-phone-msn5ur-10396259"
+  },
+  {
+    "key": "realme_16x_5g_6_128",
+    "model": "Realme 16x 5G 6/128GB",
+    "amount_inr": 28599,
+    "observed_at": "2026-11-26T08:34:11.504+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16x-5g-128-gb-6-gb-ram-endurance-brown-mobile-phone-msn5uq-10396257"
+  },
+  {
+    "key": "realme_16x_5g_6_256",
+    "model": "Realme 16x 5G 6/256GB",
+    "amount_inr": 30999,
+    "observed_at": "2026-11-26T08:34:11.523+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16x-5g-256-gb-6-gb-ram-glory-white-mobile-phone-msn5ur-10396260"
+  },
+  {
+    "key": "google_pixel_11_256",
+    "model": "Google Pixel 11 256GB",
+    "amount_inr": 85499,
+    "observed_at": "2026-11-26T08:34:11.660+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-11-256-gb-12-gb-ram-pistachio-mobile-phone-msq5wg-10405906"
+  },
+  {
+    "key": "google_pixel_11_512",
+    "model": "Google Pixel 11 512GB",
+    "amount_inr": 94999,
+    "observed_at": "2026-11-26T08:34:12.566+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-11-512-gb-12-gb-ram-frost-mobile-phone-msq5wg-10405900"
+  },
+  {
+    "key": "google_pixel_11_pro_256",
+    "model": "Google Pixel 11 Pro 256GB",
+    "amount_inr": 119999,
+    "observed_at": "2026-11-26T08:34:13.014+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-11-pro-256-gb-12-gb-ram-obsidian-mobile-phone-msq5wf-10405892"
+  },
+  {
+    "key": "google_pixel_11_pro_512",
+    "model": "Google Pixel 11 Pro 512GB",
+    "amount_inr": 134999,
+    "observed_at": "2026-11-26T08:34:13.240+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-11-pro-512-gb-12-gb-ram-canyon-mobile-phone-msq5wg-10405902"
+  },
+  {
+    "key": "google_pixel_11_pro_xl_256",
+    "model": "Google Pixel 11 Pro XL 256GB",
+    "amount_inr": 134999,
+    "observed_at": "2026-11-26T08:34:13.258+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-11-pro-xl-256-gb-12-gb-ram-canyon-mobile-phone-msq5wf-10405895"
+  },
+  {
+    "key": "google_pixel_11_pro_xl_512",
+    "model": "Google Pixel 11 Pro XL 512GB",
+    "amount_inr": 149999,
+    "observed_at": "2026-11-26T08:34:13.329+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-11-pro-xl-512-gb-16-gb-ram-obsidian-mobile-phone-msq5wg-10405889"
+  },
+  {
+    "key": "google_pixel_11_pro_fold_16_512",
+    "model": "Google Pixel 11 Pro Fold 16/512GB",
+    "amount_inr": 186999,
+    "observed_at": "2026-11-26T08:34:14.585+00:00",
+    "source_url": "https://www.reliancedigital.in/product/google-pixel-11-pro-fold-512-gb-16-gb-ram-olive-mobile-phone-msq5wf-10405909"
+  },
+  {
+    "key": "iqoo_z11_5g_6_128",
+    "model": "iQOO Z11 5G 6/128GB",
+    "amount_inr": 34999,
+    "observed_at": "2026-11-26T08:34:15.931+00:00",
+    "source_url": "https://www.reliancedigital.in/product/iqoo-z11-128-gb-6-gb-ram-green-mobile-phone-mt8ajh-10556142"
+  },
+  {
+    "key": "iqoo_z11_5g_12_256",
+    "model": "iQOO Z11 5G 12/256GB",
+    "amount_inr": 49999,
+    "observed_at": "2026-11-26T08:34:16.432+00:00",
+    "source_url": "https://www.reliancedigital.in/product/iqoo-z11-256-gb-12-gb-ram-blue-mobile-phone-mt8aji-10556144"
+  },
+  {
+    "key": "oneplus_15r_12_256",
+    "model": "OnePlus 15R 12/256GB",
+    "amount_inr": 59999,
+    "observed_at": "2026-11-26T08:34:16.798+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-15r-5g-256-gb-12-gb-ram-charcoal-black-mobile-phone-mj9u7y-9695987"
+  },
+  {
+    "key": "oneplus_15r_12_512",
+    "model": "OnePlus 15R 12/512GB",
+    "amount_inr": 64999,
+    "observed_at": "2026-11-26T08:34:16.956+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-15r-5g-512-gb-12-gb-ram-charcoal-black-mobile-phone-mj9u7y-9695991"
+  },
+  {
+    "key": "oppo_find_x9_16_512",
+    "model": "Oppo Find X9 16/512GB",
+    "amount_inr": 94999,
+    "observed_at": "2026-11-26T08:37:30.421+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-find-x9-5g-512-gb-16-gb-ram-space-black-mobile-phone-mhsy65-9572226"
+  },
+  {
+    "key": "samsung_s26_fe_256",
+    "model": "Samsung Galaxy S26 FE 256GB",
+    "amount_inr": 79999,
+    "observed_at": "2026-11-26T08:34:26.301+00:00",
+    "source_url": "https://www.reliancedigital.in/product/samsung-galaxy-s26-fe-5g-256-gb-8-gb-ram-with-galaxy-ai-50-mp-camera-with-provisual-engine-my-fancam-photo-assist-super-steady-video-dynamic-amoled-2x-ip68-8k-video-recording-blueberry-mobile-phone-mu5k2j-10621030"
+  },
+  {
+    "key": "vivo_y31t_5g_4_128",
+    "model": "Vivo Y31t 5G 4/128GB",
+    "amount_inr": 26999,
+    "observed_at": "2026-11-26T08:34:26.897+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y31t-5g-128-gb-4-gb-ram-golden-mist-mobile-phone-mth2qx-10566678"
+  },
+  {
+    "key": "vivo_y31t_5g_6_128",
+    "model": "Vivo Y31t 5G 6/128GB",
+    "amount_inr": 31499,
+    "observed_at": "2026-11-26T08:34:27.167+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y31t-5g-128-gb-6-gb-ram-golden-mist-mobile-phone-mth2qx-10566673"
+  },
+  {
+    "key": "vivo_y31t_5g_6_256",
+    "model": "Vivo Y31t 5G 6/256GB",
+    "amount_inr": 34999,
+    "observed_at": "2026-11-26T08:34:27.996+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y31t-5g-256-gb-6-gb-ram-festive-red-mobile-phone-mth2qx-10566672"
+  },
+  {
+    "key": "realme_16_pro_harry_potter_5g_12_256",
+    "model": "Realme 16 Pro 5G Harry Potter Edition 12/256GB",
+    "amount_inr": 62999,
+    "observed_at": "2026-11-26T08:34:28.903+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16-pro-5g-harry-potter-edition-256-gb-12-gb-ram-magic-brown-mobile-phone-mul2bn-10643515"
+  },
+  {
+    "key": "oneplus_n6_lite_4_64",
+    "model": "OnePlus N6 Lite 4/64GB",
+    "amount_inr": 16999,
+    "observed_at": "2026-11-26T08:34:28.924+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-n6-lite-64-gb-4-gb-ram-neo-green-mobile-phone-muxq20-10759535"
+  },
+  {
+    "key": "oppo_a6s_5g_4_128",
+    "model": "Oppo A6s 5G 4/128GB",
+    "amount_inr": 24999,
+    "observed_at": "2026-11-26T08:34:29.776+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-a6s-5g-128-gb-4-gb-ram-plum-purple-mobile-phone-mmotgj-9984577"
+  },
+  {
+    "key": "oppo_a6s_5g_6_128",
+    "model": "Oppo A6s 5G 6/128GB",
+    "amount_inr": 27999,
+    "observed_at": "2026-11-26T08:34:29.855+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-a6s-5g-128-gb-6-gb-ram-plum-purple-mobile-phone-mmotgi-9984575"
+  },
+  {
+    "key": "oneplus_15_16_512",
+    "model": "OnePlus 15 16/512GB",
+    "amount_inr": 93999,
+    "observed_at": "2026-11-26T08:34:30.630+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-15-5g-512-gb-16-gb-ram-sand-storm-mobile-phone-mhuebb-9576512"
+  },
+  {
+    "key": "poco_m7_pro_5g_6_128",
+    "model": "Poco M7 Pro 5G 6/128GB",
+    "amount_inr": 14999,
+    "observed_at": "2026-11-26T08:34:30.836+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-m7-pro-5g-128-gb-6-gb-ram-lavender-mobile-phone-m4qzh0-8769437"
+  },
+  {
+    "key": "oneplus_13_16_512",
+    "model": "OnePlus 13 16/512GB",
+    "amount_inr": 76999,
+    "observed_at": "2026-11-26T08:34:31.653+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-13-512-gb-16-gb-ram-black-eclipse-mobile-phone-m5nsa1-8822002"
+  },
+  {
+    "key": "oneplus_13r_12_256",
+    "model": "OnePlus 13R 12/256GB",
+    "amount_inr": 42999,
+    "observed_at": "2026-11-26T08:34:31.660+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-13r-256-gb-12-gb-ram-astral-trail-mobile-phone-m5nsa1-8822009"
+  },
+  {
+    "key": "oneplus_13r_16_512",
+    "model": "OnePlus 13R 16/512GB",
+    "amount_inr": 49999,
+    "observed_at": "2026-11-26T08:34:31.885+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-13r-512-gb-16-gb-ram-nebula-noir-mobile-phone-m5nsa1-8822004"
+  },
+  {
+    "key": "poco_m7_5g_8_128",
+    "model": "Poco M7 5G 8/128GB",
+    "amount_inr": 13499,
+    "observed_at": "2026-11-26T08:34:32.075+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-m7-5g-128-gb-8-gb-ram-blue-mobile-phone-m7xbs3-8969362"
+  },
+  {
+    "key": "oneplus_nord_6_12_256",
+    "model": "OnePlus Nord 6 12/256GB",
+    "amount_inr": 52999,
+    "observed_at": "2026-11-26T08:34:34.883+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oneplus-nord-6-5g-256-gb-12-gb-ram-fresh-mint-mobile-phone-moiium-10047668"
+  },
+  {
+    "key": "oppo_f33_5g_6_128",
+    "model": "Oppo F33 5G 6/128GB",
+    "amount_inr": 34999,
+    "observed_at": "2026-11-26T08:34:35.131+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-f33-5g-128-gb-6-gb-ram-forest-green-mobile-phone-mo15q4-10019339"
+  },
+  {
+    "key": "oppo_k13_turbo_5g_8_128",
+    "model": "Oppo K13 Turbo 5G 8/128GB",
+    "amount_inr": 27999,
+    "observed_at": "2026-11-26T08:34:35.143+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-k13-turbo-128-gb-8-gb-ram-midnight-maverick-mobile-phone-mecddz-9342567"
+  },
+  {
+    "key": "oppo_k13_turbo_5g_8_256",
+    "model": "Oppo K13 Turbo 5G 8/256GB",
+    "amount_inr": 29999,
+    "observed_at": "2026-11-26T08:34:35.161+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-k13-turbo-256-gb-8-gb-ram-midnight-maverick-mobile-phone-mecdqq-9342571"
+  },
+  {
+    "key": "oppo_k13_turbo_pro_5g_12_256",
+    "model": "Oppo K13 Turbo Pro 5G 12/256GB",
+    "amount_inr": 36999,
+    "observed_at": "2026-11-26T08:34:35.686+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-k13-turbo-pro-256-gb-12-gb-ram-purple-phantom-mobile-phone-megvqs-9343151"
+  },
+  {
+    "key": "oppo_k13_turbo_pro_5g_8_256",
+    "model": "Oppo K13 Turbo Pro 5G 8/256GB",
+    "amount_inr": 34999,
+    "observed_at": "2026-11-26T08:34:36.631+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-k13-turbo-pro-256-gb-8-gb-ram-purple-phantom-mobile-phone-megv8g-9343149"
+  },
+  {
+    "key": "poco_c75_5g_4_64",
+    "model": "Poco C75 5G 4/64GB",
+    "amount_inr": 10999,
+    "observed_at": "2026-11-26T08:34:36.743+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-c75-5g-64-gb-4-gb-ram-silver-mobile-phone-m4qzgy-8769435"
+  },
+  {
+    "key": "poco_m7_plus_5g_4_128",
+    "model": "Poco M7 Plus 5G 4/128GB",
+    "amount_inr": 15499,
+    "observed_at": "2026-11-26T08:37:53.235+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-m7-plus-5g-128-gb-4-gb-ram-blue-mobile-phone-meiknk-9344853"
+  },
+  {
+    "key": "poco_m7_plus_5g_6_128",
+    "model": "Poco M7 Plus 5G 6/128GB",
+    "amount_inr": 16999,
+    "observed_at": "2026-11-26T08:37:54.046+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-m7-plus-5g-128-gb-6-gb-ram-blue-mobile-phone-meiknk-9344852"
+  },
+  {
+    "key": "poco_m7_plus_5g_8_128",
+    "model": "Poco M7 Plus 5G 8/128GB",
+    "amount_inr": 17999,
+    "observed_at": "2026-11-26T08:34:37.483+00:00",
+    "source_url": "https://www.reliancedigital.in/product/poco-m7-plus-5g-128-gb-8-gb-ram-blue-mobile-phone-meiku0-9344858"
+  },
+  {
+    "key": "realme_15x_5g_8_256",
+    "model": "Realme 15x 5G (8GB/256GB)",
+    "amount_inr": 26999,
+    "observed_at": "2026-11-26T08:34:38.948+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-15x-5g-256-gb-8-gb-ram-aqua-blue-mobile-phone-mg51lu-9490124"
+  },
+  {
+    "key": "realme_16_5g_12_256",
+    "model": "Realme 16 5G 12/256GB",
+    "amount_inr": 45599,
+    "observed_at": "2026-11-26T08:34:39.219+00:00",
+    "source_url": "https://www.reliancedigital.in/product/realme-16-5g-256-gb-12-gb-ram-air-black-mobile-phone-mniuje-10005738"
+  },
+  {
+    "key": "vivo_t5e_4_64",
+    "model": "Vivo T5e 4/64GB",
+    "amount_inr": 13999,
+    "observed_at": "2026-11-26T08:34:42.351+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-t5e-5g-64-gb-4-gb-ram-grey-mobile-phone-ms7en8-10332208"
+  },
+  {
+    "key": "vivo_y05_4_64",
+    "model": "Vivo Y05 4/64GB",
+    "amount_inr": 15999,
+    "observed_at": "2026-11-26T08:34:42.739+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y05-64-gb-4-gb-ram-champagne-gold-mobile-phone-mosi7d-10055155"
+  },
+  {
+    "key": "vivo_y19e_4_64",
+    "model": "Vivo Y19e 4/64GB",
+    "amount_inr": 9999,
+    "observed_at": "2026-11-26T08:34:42.751+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y19e-5g-64-gb-4-gb-ram-titanium-silver-mobile-phone-m8sfo3-9045979"
+  },
+  {
+    "key": "vivo_y31_5g_6_128",
+    "model": "Vivo Y31 5G 6/128GB",
+    "amount_inr": 27999,
+    "observed_at": "2026-11-26T08:34:43.203+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-y31-5g-128-gb-6-gb-ram-blush-red-mobile-phone-mrkkzi-10306334"
+  },
+  {
+    "key": "iphone_duo_256",
+    "model": "iPhone Duo 256GB",
+    "amount_inr": 299900,
+    "observed_at": "2026-11-26T08:34:43.721+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-duo-256-gb-star-white-mv9cyl-10782715"
+  },
+  {
+    "key": "iphone_duo_512",
+    "model": "iPhone Duo 512GB",
+    "amount_inr": 324900,
+    "observed_at": "2026-11-26T08:34:44.017+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-duo-512-gb-star-white-mv9cyn-10782712"
+  },
+  {
+    "key": "iphone_duo_1tb",
+    "model": "iPhone Duo 1TB",
+    "amount_inr": 374900,
+    "observed_at": "2026-11-26T08:34:44.368+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-duo-1-tb-night-sky-mv9cyl-10782714"
+  },
+  {
+    "key": "iphone_duo_2tb",
+    "model": "iPhone Duo 2TB",
+    "amount_inr": 449900,
+    "observed_at": "2026-11-26T08:34:44.634+00:00",
+    "source_url": "https://www.reliancedigital.in/product/apple-iphone-duo-2-tb-star-white-mv9cym-10782717"
+  },
+  {
+    "key": "vivo_v80_8_128",
+    "model": "Vivo V80 8/128GB",
+    "amount_inr": 62999,
+    "observed_at": "2026-11-26T08:34:44.956+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-v80-5g-128-gb-8-gb-ram-stellar-black-mobile-phone-muzcr4-10770995"
+  },
+  {
+    "key": "vivo_v80_8_256",
+    "model": "Vivo V80 8/256GB",
+    "amount_inr": 69999,
+    "observed_at": "2026-11-26T08:34:45.323+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-v80-5g-256-gb-8-gb-ram-horizon-blue-mobile-phone-muzcr3-10770994"
+  },
+  {
+    "key": "vivo_v80_8_512",
+    "model": "Vivo V80 8/512GB",
+    "amount_inr": 79999,
+    "observed_at": "2026-11-26T08:34:45.772+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-v80-5g-512-gb-8-gb-ram-sunrise-anthem-mobile-phone-muzcr4-10770988"
+  },
+  {
+    "key": "vivo_x_fold6_12_512",
+    "model": "Vivo X Fold6 12/512GB",
+    "amount_inr": 220000,
+    "observed_at": "2026-11-26T08:34:46.177+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-x-fold-6-5g-512-gb-12-gb-ram-nebula-teal-mobile-phone-mv6jit-10779700"
+  },
+  {
+    "key": "vivo_s2_fe_6_128",
+    "model": "Vivo S2 FE 6/128GB",
+    "amount_inr": 38999,
+    "observed_at": "2026-11-26T08:34:46.251+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-s2-fe-5g-128-gb-6-gb-ram-stellar-green-mobile-phone-mv6jiu-10779696"
+  },
+  {
+    "key": "vivo_s2_fe_8_128",
+    "model": "Vivo S2 FE 8/128GB",
+    "amount_inr": 42999,
+    "observed_at": "2026-11-26T08:34:46.707+00:00",
+    "source_url": "https://www.reliancedigital.in/product/vivo-s2-fe-5g-128-gb-8-gb-ram-zen-white-mobile-phone-mv6jis-10779703"
+  },
+  {
+    "key": "oppo_find_x10_12_256",
+    "model": "Oppo Find X10 12/256GB",
+    "amount_inr": 139999,
+    "observed_at": "2026-11-26T08:34:47.103+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-find-x10-5g-256-gb-12-gb-ram-glacier-blue-mobile-phone-demo-mvi2tm-10791101"
+  },
+  {
+    "key": "oppo_find_x10_12_512",
+    "model": "Oppo Find X10 12/512GB",
+    "amount_inr": 169999,
+    "observed_at": "2026-11-26T08:34:47.612+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-find-x10-5g-512-gb-12-gb-ram-mist-grey-mobile-phone-mvi2tn-10791104"
+  },
+  {
+    "key": "oppo_find_x10_pro_max_12_512",
+    "model": "Oppo Find X10 Pro Max 12/512GB",
+    "amount_inr": 199999,
+    "observed_at": "2026-11-26T08:34:47.951+00:00",
+    "source_url": "https://www.reliancedigital.in/product/oppo-find-x10-pro-max-5g-512-gb-12-gb-ram-titanium-mobile-phone-mvi2to-10791105"
+  }
+]

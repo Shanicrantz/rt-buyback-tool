@@ -15,6 +15,8 @@ Scope: new cash prices only. Resale, `net_new_inr`, International rows and the e
 
 Dry run without touching the project: `RT_ROOT=<scratch git copy> RT_TODAY=<date> zsh _refresh_template/new_run.sh`. The collectors still read the real `phone_db.json`; they only read it.
 
+Blocked retailer (added 2026-11-29, v6.44): when a saved listing's page answers HTTP 403, `prepare_obs.py` lets the saved price compete as a candidate with its original observation date (lowest offer wins; it still expires 7 days after it was really seen) and lists it in `carried-blocked-source.json`. That day Reliance Digital refused the sitemap and every product page; without the carry 99 prices dropped early and 133 rose to higher Flipkart listings. Never work around the block.
+
 History: rebuilt 2026-11-14 from the v6.32 run (its folder was on the damaged 1TB drive). Fixes made since then: resale is labelled `estimated` only inside the 10-day window, the tests run one at a time, and `release_check.py` was added.
 
 ## Stage 2: resale + new launches (`resale/`, after the weekly release)

@@ -61,7 +61,7 @@ def resale_fresh(entry):
     if not r or not r.get('observed_at'):return False
     age=(now-datetime.fromisoformat(r['observed_at'].replace('Z','+00:00'))).total_seconds()
     return 0<=age<=10*86400
-rows=[];identity_holds=[];moves=[]
+rows=[];identity_holds=[];moves=[];carried_rows=[]
 for row in scope['models']:
     key=row['key'];entry=db[key];candidates=[];checks=[];statuses=[]
     for result in [new[key],rel[key]]:
@@ -86,6 +86,20 @@ for row in scope['models']:
     candidates=[r for r in candidates if r not in rejected]
     if key in ram_holds:candidates=[];statuses=['unverified']
     ref=min(candidates,key=lambda x:x['amount_inr']) if candidates else None
+    # Source blocked today (HTTP 403, e.g. Reliance Digital on 2026-11-29): a blocked page says nothing about the
+    # price, so the saved listing is carried with its ORIGINAL observation date and still expires 7 days after it.
+    # It competes as a candidate (lowest offer wins). Dropping it would push the actual-age quote onto the saved-resale fallback early. Same rule as the resale stage.
+    carried=None
+    if key not in ram_holds and key!='redmi_pad_se_4_128' and key in saved and saved[key].get('fetch',{}).get('http_status')==403 and entry.get('current_new_price'):
+        prior=entry['current_new_price']
+        try:
+            validate(prior,entry,True,now)
+            # Lowest offer still wins: a higher listing found elsewhere today does not replace a cheaper one we could not re-read.
+            if ref is None or prior['amount_inr']<ref['amount_inr']:carried=ref=prior
+        except AssertionError:pass
+        if carried:
+            carried_rows.append(dict(key=key,model=entry['display_name'],amount_inr=ref['amount_inr'],observed_at=ref['observed_at'],source_url=ref['source_url']))
+            checks.append(dict(source_url=ref['source_url'],observed_at=saved[key]['fetch']['observed_at'],outcome='Source blocked today (HTTP 403): saved listing of '+ref['observed_at'][:10]+' carried unchanged with its original date',http_status=403))
     if key=='redmi_pad_se_4_128':ref=None
     # Review-only (2026-11-06): holding these raised some actual-age quotes (fallback to saved resale), so the
     # listing is kept as in v6.30 and the signal is reported for Shane instead of changing the price.
@@ -96,7 +110,7 @@ for row in scope['models']:
         markup_holds.append(dict(key=key,model=entry['display_name'],source_url=ref['source_url'],amount_inr=ref['amount_inr'],reason=held))
         checks.append(dict(source_url=ref['source_url'],observed_at=ref['observed_at'],outcome=held,evidence_file=ref['evidence_file'],sha256=ref['sha256']))
         ref=None;statuses=['unverified']
-    note='Current new cash price '+('verified from exact available listing' if ref else 'pending: no acceptable available exact new offer in checked sources')+'. Individual source observation dates preserved; Moradabad checkout/delivery not verified. Resale not re-checked in this new-price refresh; any prior dated resale reference is retained unchanged, subject to its existing freshness limit.'
+    note='Current new cash price '+('NOT re-checked today: the retailer blocked the request (HTTP 403), so the exact listing verified on '+ref['observed_at'][:10]+' is carried with that date' if carried else 'verified from exact available listing' if ref else 'pending: no acceptable available exact new offer in checked sources')+'. Individual source observation dates preserved; Moradabad checkout/delivery not verified. Resale not re-checked in this new-price refresh; any prior dated resale reference is retained unchanged, subject to its existing freshness limit.'
     if key in ram_holds:note+=' '+ram_holds[key]['reason']
     if held:note+=' '+held
     rows.append(dict(key=key,new_price_status='verified' if ref else 'unavailable' if statuses and all(s=='unavailable' for s in statuses) else 'unverified',current_new_price=ref,resale_status=('estimated' if resale_fresh(entry) and (entry.get('market_refresh') or {}).get('resale_status')=='estimated' else 'unverified'),new_price_checks=checks,note=note))
@@ -106,8 +120,8 @@ RUN=read('run.json')
 version=sys.argv[1] if len(sys.argv)>1 else RUN['version']
 assert version==RUN['version'],'version argument differs from run.json'
 payload=dict(checked_at=m.stamp(),release_version=version,scope_policy='all-catalogue-v1',scope_definition=scope['definition'],research_manifest=str(W/'scope.json'),models=rows,
-  changelog=RUN['date_label']+' weekly full-catalogue NEW-price refresh: every domestic variant re-checked on Flipkart exact product pages, the Reliance Digital product sitemap, category-specific nonphone offers and every previously saved exact listing. Lowest verified exact in-stock new cash offer kept per variant; 2+ year-old models listed above the RT known new price are reported for review (not held); pending where no acceptable current offer exists (mostly discontinued models). Resale evidence not re-researched or changed.')
-m.write(W/'old-model-markup-review.json',markup_holds);m.write(W/'variant-identity-holds.json',identity_holds);m.write(W/'new-price-moves.json',moves)
+  changelog=RUN['date_label']+' weekly full-catalogue NEW-price refresh: every domestic variant re-checked on Flipkart exact product pages, '+('the Reliance Digital product sitemap' if catalogue_meta.get('http_status')==200 else 'Reliance Digital (blocked today, HTTP '+str(catalogue_meta.get('http_status'))+': nothing read from it)')+', category-specific nonphone offers and every previously saved exact listing. Lowest verified exact in-stock new cash offer kept per variant; 2+ year-old models listed above the RT known new price are reported for review (not held); pending where no acceptable current offer exists (mostly discontinued models). '+(f'{len(carried_rows)} listings whose retailer blocked the request today keep their earlier dated price unchanged.' if carried_rows else '')+' Resale evidence not re-researched or changed.')
+m.write(W/'old-model-markup-review.json',markup_holds);m.write(W/'carried-blocked-source.json',carried_rows);m.write(W/'variant-identity-holds.json',identity_holds);m.write(W/'new-price-moves.json',moves)
 m.write(W/'observations.json',payload);m.write(W/'coverage-validation.json',m.validate_scope_coverage(payload,db))
 candidate=build(payload,db,now);(W/'candidate').mkdir(exist_ok=True)
 compact=json.dumps(candidate,ensure_ascii=False,separators=(',',':'))
@@ -118,4 +132,4 @@ html,n=re.subn(r'^const DB = (\{[^\r\n]*\});[ \t]*$',lambda _: 'const DB = '+com
 s=candidate['_meta']['last_scoped_market_refresh']
 both=[x for x in moves if x['before'] and x['after']]
 print(json.dumps(dict(scope=s['scope_count'],verified=s['new_prices_verified'],pending=s['new_prices_pending'],gained=sum(1 for x in moves if x['after'] and not x['before']),lost=sum(1 for x in moves if x['before'] and not x['after']),
-  changed=sum(1 for x in both if x['before']!=x['after']),identity_holds=len(identity_holds),markup_holds=len(markup_holds)),indent=1))
+  changed=sum(1 for x in both if x['before']!=x['after']),carried_blocked=len(carried_rows),identity_holds=len(identity_holds),markup_holds=len(markup_holds)),indent=1))
