@@ -1,0 +1,95 @@
+{
+ "ok": true,
+ "version": "6.49",
+ "checks": {
+  "candidate pair identical": {
+   "ok": true,
+   "detail": ""
+  },
+  "version": {
+   "ok": true,
+   "detail": "6.49"
+  },
+  "html outside DB line unchanged": {
+   "ok": true,
+   "detail": ""
+  },
+  "catalogue keys = previous + verified launches only": {
+   "ok": true,
+   "detail": "2497 records, 7 launches"
+  },
+  "launch samsung_f70_5g_4_128 sane": {
+   "ok": true,
+   "detail": "Samsung Galaxy F70 5G 4/128GB first sale 2026-10-20 tier C"
+  },
+  "launch samsung_f70_5g_6_128 sane": {
+   "ok": true,
+   "detail": "Samsung Galaxy F70 5G 6/128GB first sale 2026-10-20 tier C"
+  },
+  "launch samsung_a08_4_64 sane": {
+   "ok": true,
+   "detail": "Samsung Galaxy A08 LTE 4/64GB first sale 2026-10-01 tier C"
+  },
+  "launch samsung_f08_4_64 sane": {
+   "ok": true,
+   "detail": "Samsung Galaxy F08 4GB/64GB first sale 2026-10-08 tier C"
+  },
+  "launch oppo_k14_plus_5g_6_128 sane": {
+   "ok": true,
+   "detail": "Oppo K14 Plus 5G 6/128GB first sale 2026-10-08 tier C"
+  },
+  "launch oppo_k14_plus_5g_8_128 sane": {
+   "ok": true,
+   "detail": "Oppo K14 Plus 5G 8/128GB first sale 2026-10-08 tier C"
+  },
+  "launch oppo_k14_plus_5g_8_256 sane": {
+   "ok": true,
+   "detail": "Oppo K14 Plus 5G 8/256GB first sale 2026-10-08 tier C"
+  },
+  "fresh resale refs are labelled estimates with no buyback back-solve": {
+   "ok": true,
+   "detail": "9 fresh"
+  },
+  "no competitor quote or sold price manufactured": {
+   "ok": true,
+   "detail": ""
+  },
+  "production unchanged since baseline": {
+   "ok": true,
+   "detail": ""
+  },
+  "all JS suites pass": {
+   "ok": true,
+   "detail": "SUITES 12 FAILED 0"
+  },
+  "full-catalogue coverage": {
+   "ok": true,
+   "detail": ""
+  },
+  "verified new prices >= 450 (sources not blocked)": {
+   "ok": true,
+   "detail": "499 verified / 2482"
+  },
+  "no numeric inversions": {
+   "ok": true,
+   "detail": "0"
+  },
+  "no-age quote changes <= 40": {
+   "ok": true,
+   "detail": "0 changed"
+  },
+  "no no-age quote rises above 8%": {
+   "ok": true,
+   "detail": ""
+  },
+  "no model lost its no-age quote": {
+   "ok": true,
+   "detail": ""
+  },
+  "no new counter blocks": {
+   "ok": true,
+   "detail": "0 -> 0"
+  }
+ },
+ "no_age_changes": []
+}

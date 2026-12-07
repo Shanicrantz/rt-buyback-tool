@@ -1,0 +1,11 @@
+{
+ "version": "6.49",
+ "previous_version": "6.48",
+ "date": "2026-12-07",
+ "date_label": "7 December",
+ "kind": "launch gap fix (no new-price or resale re-check)",
+ "new_price_run": "_weekly_refresh/2026-12-07-v6.48-resale",
+ "old_cache": "rt-buyback-cache-v6-48-resale-20261207",
+ "new_cache": "rt-buyback-cache-v6-49-launches-20261207",
+ "git_head": "cbe38706"
+}

@@ -1,0 +1,125 @@
+[
+ {
+  "key": "tecno_spark_50s_5g_6_128",
+  "display_name": "Tecno Spark 50s 5G 6/128GB",
+  "tier": "D",
+  "launch_price": 19999,
+  "first_sale": "2026-10-20",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.devdiscourse.com/article/business/3993541-tecno-launches-aggressive-5g-for-the-festive-season-with-spark-50s-5g-at-rs-19999",
+   "https://www.fonearena.com/blog/495229/tecno-spark-50s-5g-price-india-specifications.html"
+  ]
+ },
+ {
+  "key": "tecno_spark_50s_5g_8_128",
+  "display_name": "Tecno Spark 50s 5G 8/128GB",
+  "tier": "D",
+  "launch_price": 22999,
+  "first_sale": "2026-10-20",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.devdiscourse.com/article/business/3993541-tecno-launches-aggressive-5g-for-the-festive-season-with-spark-50s-5g-at-rs-19999",
+   "https://www.fonearena.com/blog/495229/tecno-spark-50s-5g-price-india-specifications.html"
+  ]
+ },
+ {
+  "key": "samsung_f70_5g_4_128",
+  "display_name": "Samsung Galaxy F70 5G 4/128GB",
+  "tier": "C",
+  "launch_price": 19999,
+  "first_sale": "2026-10-20",
+  "foldable": false,
+  "launch_sources": [
+   "https://gadgets.beebom.com/news/samsung-galaxy-f70-5g-launched-in-india-key-specs-price-sale-date",
+   "https://gadgets.beebom.com/news/samsung-galaxy-f70-goes-on-sale-in-india-today-price-offers-and-specifications"
+  ]
+ },
+ {
+  "key": "samsung_f70_5g_6_128",
+  "display_name": "Samsung Galaxy F70 5G 6/128GB",
+  "tier": "C",
+  "launch_price": 22999,
+  "first_sale": "2026-10-20",
+  "foldable": false,
+  "launch_sources": [
+   "https://gadgets.beebom.com/news/samsung-galaxy-f70-5g-launched-in-india-key-specs-price-sale-date",
+   "https://gadgets.beebom.com/news/samsung-galaxy-f70-goes-on-sale-in-india-today-price-offers-and-specifications"
+  ]
+ },
+ {
+  "key": "samsung_a08_4_64",
+  "display_name": "Samsung Galaxy A08 LTE 4/64GB",
+  "tier": "C",
+  "launch_price": 18499,
+  "first_sale": "2026-10-01",
+  "foldable": false,
+  "launch_sources": [
+   "https://news.samsung.com/in/the-samsung-galaxy-a08-a-budget-friendly-performer-for-everyday-productivity-and-photography",
+   "https://www.thehansindia.com/tech/samsung-galaxy-a08-launched-in-india-with-6-year-updates-1127999"
+  ]
+ },
+ {
+  "key": "samsung_m08_4_64",
+  "display_name": "Samsung Galaxy M08 4GB/64GB",
+  "tier": "C",
+  "launch_price": 16999,
+  "first_sale": "2026-10-08",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/samsung-galaxy-f08-4g-and-galaxy-m08-4g-listed-on-samsung-india-website-revealing-6-7-display-50mp-camera-and-6000mah-battery/",
+   "https://gadgets.beebom.com/mobile/samsung-galaxy-m08"
+  ]
+ },
+ {
+  "key": "samsung_f08_4_64",
+  "display_name": "Samsung Galaxy F08 4GB/64GB",
+  "tier": "C",
+  "launch_price": 16999,
+  "first_sale": "2026-10-08",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.thetechoutlook.com/new-release/gadgets-release/mobile/samsung-galaxy-f08-4g-listed-on-flipkart-at-inr-16999-inr-1000-coupon-discount-brings-its-price-down-to-inr-15999/",
+   "https://zoutons.com/news/flipkart-bbd-2026-samsung-galaxy-prices-s25-s26-a36-f70-fold8"
+  ]
+ },
+ {
+  "key": "oppo_k14_plus_5g_6_128",
+  "display_name": "Oppo K14 Plus 5G 6/128GB",
+  "tier": "C",
+  "launch_price": 29999,
+  "first_sale": "2026-10-08",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.fonearena.com/blog/?p=493580",
+   "https://www.gizbot.com/mobile/news/oppo-k14-plus-5g-now-available-for-purchase-india-flipkart-price-specifications-offers-129015.html",
+   "https://www.oppo.com/in/smartphones/series-k/k14-plus-5g/specs/"
+  ]
+ },
+ {
+  "key": "oppo_k14_plus_5g_8_128",
+  "display_name": "Oppo K14 Plus 5G 8/128GB",
+  "tier": "C",
+  "launch_price": 32999,
+  "first_sale": "2026-10-08",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.fonearena.com/blog/?p=493580",
+   "https://www.gizbot.com/mobile/news/oppo-k14-plus-5g-now-available-for-purchase-india-flipkart-price-specifications-offers-129015.html",
+   "https://www.oppo.com/in/smartphones/series-k/k14-plus-5g/specs/"
+  ]
+ },
+ {
+  "key": "oppo_k14_plus_5g_8_256",
+  "display_name": "Oppo K14 Plus 5G 8/256GB",
+  "tier": "C",
+  "launch_price": 35999,
+  "first_sale": "2026-10-08",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.fonearena.com/blog/?p=493580",
+   "https://www.gizbot.com/mobile/news/oppo-k14-plus-5g-now-available-for-purchase-india-flipkart-price-specifications-offers-129015.html",
+   "https://www.oppo.com/in/smartphones/series-k/k14-plus-5g/specs/"
+  ]
+ }
+]

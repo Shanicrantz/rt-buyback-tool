@@ -134,6 +134,15 @@ test('standalone and inline DB agree; only scoped records changed',()=>{
    assert.equal(db[key].current_new_price.kind,'retail_cash_price');assert.equal(db[key].current_new_price.condition,'new');
    assert.equal(db[key].resale_target_a1,undefined);assert.equal(db[key].current_resale_price,undefined);assert.equal(typeof db[key].price_reference_pending,'string');
   }
+  else if(/^(samsung_f70_5g_|samsung_a08_|samsung_f08_|oppo_k14_plus_5g_)/.test(key)){
+   // v6.49 (2026-12-07): launch gap fix - India first sale 1-20 Oct, missed by earlier launch checks; added from exact in-stock new Flipkart listings; series tier, no resale.
+   const expected={samsung_f70_5g_4_128:['Samsung Galaxy F70 5G 4/128GB',19999,'2026-10-20','C'],samsung_f70_5g_6_128:['Samsung Galaxy F70 5G 6/128GB',22999,'2026-10-20','C'],samsung_a08_4_64:['Samsung Galaxy A08 LTE 4/64GB',18499,'2026-10-01','C'],samsung_f08_4_64:['Samsung Galaxy F08 4GB/64GB',16999,'2026-10-08','C'],oppo_k14_plus_5g_6_128:['Oppo K14 Plus 5G 6/128GB',29999,'2026-10-08','C'],oppo_k14_plus_5g_8_128:['Oppo K14 Plus 5G 8/128GB',32999,'2026-10-08','C'],oppo_k14_plus_5g_8_256:['Oppo K14 Plus 5G 8/256GB',35999,'2026-10-08','C']}[key];
+   assert.ok(expected,key);assert.deepEqual([db[key].display_name,db[key].net_new_inr,db[key].launch_date,db[key].tier],expected);
+   assert.equal(db[key].launch_date_verified,true);assert.equal(db[key].net_new_price_basis,'official_launch_period_history_only');
+   assert.ok(db[key].launch_sources.length>=3&&db[key].launch_sources.every(s=>s.source_url.startsWith('https://')&&s.sha256));
+   assert.equal(db[key].current_new_price.kind,'retail_cash_price');assert.equal(db[key].current_new_price.condition,'new');
+   assert.equal(db[key].resale_target_a1,undefined);assert.equal(db[key].current_resale_price,undefined);assert.equal(typeof db[key].price_reference_pending,'string');
+  }
   else {assert.equal(key,'vivo_x60_pro_plus_12_256');assert.equal(db[key].catalogue_source_url,'https://shop.vivo.com/in/product/10126');assert.equal(db[key].display_name,'Vivo X60 Pro+ 12/256GB');}
  }
 });
