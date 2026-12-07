@@ -1,0 +1,74 @@
+[
+ {
+  "key": "moto_edge_70_neo_8_128",
+  "display_name": "Motorola Edge 70 Neo 8/128GB",
+  "tier": "A",
+  "launch_price": 40999,
+  "first_sale": "2026-12-01",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.mediainfoline.com/techno/motorola-launches-motorola-edge-70-neo-a-complete-premium-smartphone",
+   "https://techenclave.com/news/items/motorola-s-7-000-mah-edge-70-neo-goes-on-sale-in-india-on-1-december"
+  ]
+ },
+ {
+  "key": "vivo_x500_12_256",
+  "display_name": "Vivo X500 12/256GB",
+  "tier": "A",
+  "launch_price": 119999,
+  "first_sale": "2026-12-03",
+  "foldable": false,
+  "launch_sources": [
+   "https://vivonewsroom.in/?p=17608",
+   "https://techenclave.com/news/items/vivo-launches-x500-phones-in-india-from-1-19-999-alongside-watch-gt-2"
+  ]
+ },
+ {
+  "key": "vivo_x500_pro_12_256",
+  "display_name": "Vivo X500 Pro 12/256GB",
+  "tier": "A",
+  "launch_price": 149999,
+  "first_sale": "2026-12-03",
+  "foldable": false,
+  "launch_sources": [
+   "https://vivonewsroom.in/?p=17608",
+   "https://techenclave.com/news/items/vivo-launches-x500-phones-in-india-from-1-19-999-alongside-watch-gt-2"
+  ]
+ },
+ {
+  "key": "vivo_x500_pro_max_12_256",
+  "display_name": "Vivo X500 Pro Max 12/256GB",
+  "tier": "A",
+  "launch_price": 164999,
+  "first_sale": "2026-12-03",
+  "foldable": false,
+  "launch_sources": [
+   "https://vivonewsroom.in/?p=17608",
+   "https://techenclave.com/news/items/vivo-launches-x500-phones-in-india-from-1-19-999-alongside-watch-gt-2"
+  ]
+ },
+ {
+  "key": "vivo_x500_pro_max_12_512",
+  "display_name": "Vivo X500 Pro Max 12/512GB",
+  "tier": "A",
+  "launch_price": 179999,
+  "first_sale": "2026-12-03",
+  "foldable": false,
+  "launch_sources": [
+   "https://vivonewsroom.in/?p=17608",
+   "https://techenclave.com/news/items/vivo-launches-x500-phones-in-india-from-1-19-999-alongside-watch-gt-2"
+  ]
+ },
+ {
+  "key": "hmd_rise_4g_4_64",
+  "display_name": "HMD Rise 4G 4/64GB",
+  "tier": "C",
+  "launch_price": 10999,
+  "first_sale": "2026-12-02",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.hmd.com/en_in/hmd-rise-4g",
+   "https://gadgets.beebom.com/news/hmd-rise-launched-in-india-key-specs-price-sale-date"
+  ]
+ }
+]

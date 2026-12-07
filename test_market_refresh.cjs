@@ -125,6 +125,15 @@ test('standalone and inline DB agree; only scoped records changed',()=>{
    assert.equal(db[key].current_new_price.kind,'retail_cash_price');assert.equal(db[key].current_new_price.condition,'new');
    assert.equal(db[key].resale_target_a1,undefined);assert.equal(db[key].current_resale_price,undefined);assert.equal(typeof db[key].price_reference_pending,'string');
   }
+  else if(/^(moto_edge_70_neo_|vivo_x500_|hmd_rise_4g_)/.test(key)){
+   // v6.48 (2026-12-07): India first sale 1-3 Dec, added from exact in-stock new Flipkart listings; series tier, no resale.
+   const expected={moto_edge_70_neo_8_128:['Motorola Edge 70 Neo 8/128GB',40999,'2026-12-01','A'],vivo_x500_12_256:['Vivo X500 12/256GB',119999,'2026-12-03','A'],vivo_x500_pro_12_256:['Vivo X500 Pro 12/256GB',149999,'2026-12-03','A'],vivo_x500_pro_max_12_256:['Vivo X500 Pro Max 12/256GB',164999,'2026-12-03','A'],vivo_x500_pro_max_12_512:['Vivo X500 Pro Max 12/512GB',179999,'2026-12-03','A'],hmd_rise_4g_4_64:['HMD Rise 4G 4/64GB',10999,'2026-12-02','C']}[key];
+   assert.ok(expected,key);assert.deepEqual([db[key].display_name,db[key].net_new_inr,db[key].launch_date,db[key].tier],expected);
+   assert.equal(db[key].launch_date_verified,true);assert.equal(db[key].net_new_price_basis,'official_launch_period_history_only');
+   assert.ok(db[key].launch_sources.length>=3&&db[key].launch_sources.every(s=>s.source_url.startsWith('https://')&&s.sha256));
+   assert.equal(db[key].current_new_price.kind,'retail_cash_price');assert.equal(db[key].current_new_price.condition,'new');
+   assert.equal(db[key].resale_target_a1,undefined);assert.equal(db[key].current_resale_price,undefined);assert.equal(typeof db[key].price_reference_pending,'string');
+  }
   else {assert.equal(key,'vivo_x60_pro_plus_12_256');assert.equal(db[key].catalogue_source_url,'https://shop.vivo.com/in/product/10126');assert.equal(db[key].display_name,'Vivo X60 Pro+ 12/256GB');}
  }
 });
