@@ -1,0 +1,9 @@
+{
+ "version": "6.47",
+ "previous_version": "6.46",
+ "date": "2026-12-07",
+ "date_label": "7 December",
+ "old_cache": "rt-buyback-cache-v6-46-weekly-20261203",
+ "new_cache": "rt-buyback-cache-v6-47-weekly-20261207",
+ "git_head": "98da6a41"
+}
