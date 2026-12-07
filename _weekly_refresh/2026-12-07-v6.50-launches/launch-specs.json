@@ -1,0 +1,66 @@
+[
+ {
+  "key": "redmi_17c_5g_4_128",
+  "display_name": "Redmi 17C 5G 4/128GB",
+  "tier": "D",
+  "launch_price": 20999,
+  "first_sale": "2026-10-07",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.fonearena.com/blog/?p=493865",
+   "https://gadgets.beebom.com/news/redmi-17c-5g-launched-in-india-key-specs-features-price-sale-date",
+   "https://www.digit.in/news/mobile-phones/redmi-17c-5g-launched-in-india-price-specs-and-sale-date.html"
+  ]
+ },
+ {
+  "key": "redmi_17c_5g_6_128",
+  "display_name": "Redmi 17C 5G 6/128GB",
+  "tier": "D",
+  "launch_price": 22999,
+  "first_sale": "2026-10-07",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.fonearena.com/blog/?p=493865",
+   "https://gadgets.beebom.com/news/redmi-17c-5g-launched-in-india-key-specs-features-price-sale-date",
+   "https://www.digit.in/news/mobile-phones/redmi-17c-5g-launched-in-india-price-specs-and-sale-date.html"
+  ]
+ },
+ {
+  "key": "itel_city_300_5g_4_64",
+  "display_name": "Itel City 300 5G (4GB/64GB)",
+  "tier": "D",
+  "launch_price": 14999,
+  "first_sale": "2026-10-14",
+  "foldable": false,
+  "launch_sources": [
+   "https://gadgets.beebom.com/news/itel-city-300-5g-launched-in-india-key-specs-features-price-availability",
+   "https://www.fonearena.com/blog/495012/itel-city-300-5g-price-specifications.html"
+  ]
+ },
+ {
+  "key": "hmd_vibe_2_pro_5g_6_128",
+  "display_name": "HMD Vibe 2 Pro 5G 6/128GB",
+  "tier": "C",
+  "launch_price": 15999,
+  "first_sale": "2026-10-08",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.gizbot.com/mobile/news/hmd-vibe-2-pro-5g-launched-in-india-price-specifications-availability-128863.html",
+   "https://gadgets.beebom.com/news/hmd-vibe-2-pro-5g-launched-in-india-key-specs-price-availability",
+   "https://www.hmd.com/en_in/hmd-vibe2-pro-5g"
+  ]
+ },
+ {
+  "key": "hmd_vibe_2_pro_5g_8_128",
+  "display_name": "HMD Vibe 2 Pro 5G 8/128GB",
+  "tier": "C",
+  "launch_price": 17999,
+  "first_sale": "2026-10-08",
+  "foldable": false,
+  "launch_sources": [
+   "https://www.gizbot.com/mobile/news/hmd-vibe-2-pro-5g-launched-in-india-price-specifications-availability-128863.html",
+   "https://gadgets.beebom.com/news/hmd-vibe-2-pro-5g-launched-in-india-key-specs-price-availability",
+   "https://www.hmd.com/en_in/hmd-vibe2-pro-5g"
+  ]
+ }
+]

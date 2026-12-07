@@ -143,6 +143,15 @@ test('standalone and inline DB agree; only scoped records changed',()=>{
    assert.equal(db[key].current_new_price.kind,'retail_cash_price');assert.equal(db[key].current_new_price.condition,'new');
    assert.equal(db[key].resale_target_a1,undefined);assert.equal(db[key].current_resale_price,undefined);assert.equal(typeof db[key].price_reference_pending,'string');
   }
+  else if(/^(redmi_17c_5g_|hmd_vibe_2_pro_5g_)/.test(key)){
+   // v6.50 (2026-12-07): launch gap fix - India first sale 7-8 Oct, missed by earlier launch checks; added from exact in-stock new Flipkart listings; series tier, no resale.
+   const expected={redmi_17c_5g_4_128:['Redmi 17C 5G 4/128GB',20999,'2026-10-07','D'],redmi_17c_5g_6_128:['Redmi 17C 5G 6/128GB',22999,'2026-10-07','D'],hmd_vibe_2_pro_5g_6_128:['HMD Vibe 2 Pro 5G 6/128GB',15999,'2026-10-08','C'],hmd_vibe_2_pro_5g_8_128:['HMD Vibe 2 Pro 5G 8/128GB',17999,'2026-10-08','C']}[key];
+   assert.ok(expected,key);assert.deepEqual([db[key].display_name,db[key].net_new_inr,db[key].launch_date,db[key].tier],expected);
+   assert.equal(db[key].launch_date_verified,true);assert.equal(db[key].net_new_price_basis,'official_launch_period_history_only');
+   assert.ok(db[key].launch_sources.length>=3&&db[key].launch_sources.every(s=>s.source_url.startsWith('https://')&&s.sha256));
+   assert.equal(db[key].current_new_price.kind,'retail_cash_price');assert.equal(db[key].current_new_price.condition,'new');
+   assert.equal(db[key].resale_target_a1,undefined);assert.equal(db[key].current_resale_price,undefined);assert.equal(typeof db[key].price_reference_pending,'string');
+  }
   else {assert.equal(key,'vivo_x60_pro_plus_12_256');assert.equal(db[key].catalogue_source_url,'https://shop.vivo.com/in/product/10126');assert.equal(db[key].display_name,'Vivo X60 Pro+ 12/256GB');}
  }
 });
