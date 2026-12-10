@@ -1,4 +1,4 @@
-const C = "rt-buyback-cache-v6-50-launches-20261207";
+const C = "rt-buyback-cache-v6-51-weekly-20261210";
 const PREFIX = "rt-buyback-cache-";
 const NETWORK_WAIT_MS = 1000;
 self.addEventListener("install", e => e.waitUntil(self.skipWaiting()));
